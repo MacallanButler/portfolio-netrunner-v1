@@ -65,9 +65,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.3,
     },
-    ...['slipspace', 'apex_drop', 'ghost_mountain', 'blue_horizon', 'proj_mom', 'cafe_du_monde'].map((slug) => ({
+    ...[
+      'slipspace',
+      'apex_drop',
+      'ghost_mountain',
+      'blue_horizon',
+      'proj_mom',
+      'cafe_du_monde',
+      'fox_valley_hvac',
+      'ironclad_roofing',
+      'bennett_cole_law',
+      'maple_creek_vet',
+    ].map((slug) => ({
       url: `${baseUrl}/work/${slug}`,
-      lastModified: new Date('2026-09-21'),
+      lastModified: new Date('2026-09-30'),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),

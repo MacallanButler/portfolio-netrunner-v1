@@ -64,9 +64,14 @@ export default function BootSequence() {
           <div className="text-5xl md:text-7xl font-bold tracking-tighter text-white">
             <GlitchText text="MCB_SYSTEMS" />
           </div>
-          <h2 className="text-text-muted font-mono text-sm md:text-base font-normal">
-            Full-Stack Development & UI Architecture Studio
-          </h2>
+          <div className="space-y-1">
+            <h2 className="text-text-muted font-mono text-sm md:text-base font-normal">
+              Full-Stack Development & UI Architecture Studio
+            </h2>
+            <p className="font-mono text-xs text-white/50 tracking-wider">
+              Founded by Macallan Butler
+            </p>
+          </div>
           <div className="flex items-center justify-center gap-2 text-xs md:text-sm font-mono text-neon-cyan animate-pulse">
             <span className="w-2 h-2 rounded-full bg-neon-cyan" />
             <span>Open for new client work</span>

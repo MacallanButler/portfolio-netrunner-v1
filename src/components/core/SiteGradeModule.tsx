@@ -10,9 +10,9 @@ export function SiteGradeModule() {
       {/* SITEGRADE_DIAGNOSTIC */}
       
       {/* Title */}
-      <h3 className="text-2xl md:text-3xl font-bold text-white tracking-tight leading-tight">
+      <h2 className="text-2xl md:text-3xl font-bold text-white tracking-tight leading-tight">
         Not sure where you&apos;re starting?
-      </h3>
+      </h2>
       
       {/* Body */}
       <p className="text-xs md:text-sm text-text-muted font-sans max-w-2xl leading-relaxed">

@@ -16,6 +16,7 @@ import {
     User
 } from "lucide-react";
 import { GlitchText } from "@/components/core/GlitchText";
+import { ScrambleText } from "@/components/core/ScrambleText";
 import { trackNavClick } from "@/lib/analytics";
 
 const NAVIGATION = [
@@ -162,7 +163,7 @@ export function Sidebar() {
                                     }}
                                 >
                                     <Icon size={18} className={cn("transition-colors", isActive ? "text-neon-cyan" : "text-text-muted group-hover:text-text-primary")} />
-                                    <span>{item.name}</span>
+                                    <ScrambleText text={item.name} />
                                     {isActive && (
                                         <motion.div
                                             layoutId="sidebar-active"

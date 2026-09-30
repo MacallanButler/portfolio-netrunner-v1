@@ -39,13 +39,12 @@ const ONE_TIME_TIERS = [
     name: "STARTER",
     price: "$1,200–$1,800",
     tag: "Simple presence",
-    description: "You need to exist online. Clean, fast, and professional — a place to send people.",
+    description: "Clean, fast, and professional web presence engineered to validate trust, establish your domain, and capture inquiries.",
     features: [
-      "Up to 4 standard pages (Home, About, Services, Contact — additional or highly custom pages quoted separately)",
-      "Contact form",
-      "Mobile friendly",
-      "Basic SEO setup",
-      "Domain connected",
+      "Up to 4 standard pages (Home, About, Services, Contact — additional pages quoted separately)",
+      "Mobile-first conversion layout & contact form",
+      "Basic local SEO setup & semantic metadata",
+      "Custom domain & SSL configuration",
       "1 round of revisions",
     ],
     note: "Not included: gallery/portfolio, booking integration — available as add-ons",
@@ -53,15 +52,15 @@ const ONE_TIME_TIERS = [
   {
     name: "STANDARD",
     price: "$2,000–$3,200",
-    tag: "Polished marketing",
-    description: "Best fit for most small businesses. Built to convert visitors, not just look credible.",
+    tag: "Revenue infrastructure",
+    description: "Our flagship commercial system. Engineered to turn local search traffic into booked revenue, not just look credible.",
     features: [
       "Everything in Starter",
-      "Up to 6 standard pages",
-      "Gallery or portfolio section",
-      "Testimonials section",
-      "Booking link embedded",
-      "Google Analytics setup",
+      "Up to 6 commercial pages",
+      "LocalBusiness / Trade JSON-LD structured schema",
+      "High-conversion lead capture or booking embed",
+      "Baseline SiteGrade diagnostic & speed audit (95+ CWV)",
+      "Google Search Console & Analytics setup",
       "2 rounds of revisions",
     ],
     highlight: true,
@@ -70,12 +69,13 @@ const ONE_TIME_TIERS = [
     name: "CUSTOM",
     price: "$3,500+",
     tag: "Custom build",
-    description: "You have specific functionality needs. Quoted after discovery — no surprises.",
+    description: "Advanced systems requiring specific operational workflows, client intake wizards, or headless CMS.",
     features: [
       "Everything in Standard",
-      "Online booking or payments",
-      "CMS — edit content yourself",
-      "Email automations",
+      "Multi-step client intake or payment workflows",
+      "CMS integration — edit content without code",
+      "Automated email / CRM notification routing",
+      "Custom API integrations & database schemas",
       "3 rounds of revisions",
       "Scoped per project",
     ],
@@ -103,13 +103,13 @@ const MONTHLY_TIERS = [
     name: "GROWTH",
     price: "$150/month",
     tag: "Stay healthy & visible",
-    description: "Everything in Basic, plus a monthly check-in on how your site is actually performing — in plain English.",
+    description: "Everything in Basic, plus ongoing SiteGrade automated diagnostics, search performance tracking, and direct developer hours.",
     features: [
       { name: "Everything in Basic", included: true },
-      { name: "Monthly Lighthouse audit", included: true },
-      { name: "Google Search Console review", included: true },
-      { name: "Plain-English monthly report", included: true },
-      { name: "Security headers audit", included: true },
+      { name: "Monthly SiteGrade & Lighthouse performance audit", included: true },
+      { name: "Google Search Console indexing & keyword review", included: true },
+      { name: "Plain-English monthly executive report", included: true },
+      { name: "Security headers & vulnerability scanning", included: true },
       { name: "Up to 3hrs of work per month", included: true },
       { name: "Quarterly content refresh", included: false },
       { name: "Strategy calls", included: false },
@@ -139,7 +139,7 @@ const COMPARISON_ROWS = [
   { name: "Monthly backup verification", basic: true, growth: true, partner: true },
   { name: "Domain & hosting reminders", basic: true, growth: true, partner: true },
   { name: "Up to 1hr changes/month", basic: true, growth: true, partner: true },
-  { name: "Monthly Lighthouse audit", basic: false, growth: true, partner: true },
+  { name: "SiteGrade & Lighthouse audit", basic: false, growth: true, partner: true },
   { name: "Google Search Console review", basic: false, growth: true, partner: true },
   { name: "Plain-English monthly report", basic: false, growth: true, partner: true },
   { name: "Security headers audit", basic: false, growth: true, partner: true },
@@ -173,8 +173,8 @@ const DETAIL_ITEMS = [
     desc: "Domains and hosting plans expire. I track your renewal dates and flag them well in advance so nothing ever goes dark because of a missed invoice.",
   },
   {
-    title: "Lighthouse performance audit",
-    desc: "Google's Lighthouse tool scores your site on performance, accessibility, SEO, and best practices. I run it monthly and flag anything that's slipped.",
+    title: "SiteGrade & Lighthouse audit",
+    desc: "We run monthly SiteGrade and Google Lighthouse audits to monitor Core Web Vitals, accessibility, technical SEO, and mobile performance, flagging any regressions before they affect rankings.",
   },
   {
     title: "Google Search Console review",
@@ -278,6 +278,7 @@ export default function ServicesClient() {
 
       {/* ── THREE PILLARS OVERVIEW ── */}
       <section className="space-y-6">
+        <h2 className="sr-only">Core Service Pillars</h2>
         <div className="grid md:grid-cols-3 gap-6">
           {OVERVIEW_PILLARS.map((p, idx) => {
             const Icon = p.icon;
@@ -432,7 +433,7 @@ export default function ServicesClient() {
                       key={fIdx}
                       className={cn(
                         "text-xs font-mono flex items-start gap-2",
-                        f.included ? "text-white/70" : "text-white/20 line-through"
+                        f.included ? "text-white/70" : "text-white/45 line-through"
                       )}
                     >
                       {f.included ? (
@@ -461,9 +462,9 @@ export default function ServicesClient() {
 
       {/* ── FULL COMPARISON TABLE ── */}
       <section className="space-y-6 pt-8 border-t border-white/10">
-        <h3 className="text-xl font-bold text-white font-mono tracking-tight text-center md:text-left">
+        <h2 className="text-xl font-bold text-white font-mono tracking-tight text-center md:text-left">
           Full Comparison
-        </h3>
+        </h2>
 
         {/* Desktop Table View (visible on md+) */}
         <div className="hidden md:block overflow-x-auto border border-white/10 bg-surface-card rounded-sm">

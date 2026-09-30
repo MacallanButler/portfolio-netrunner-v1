@@ -30,12 +30,10 @@ export function ProjectImage({ id, title, className }: ProjectImageProps) {
             alt={`${title} preview`}
             width={600}
             height={338}
-            className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+            className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
             onError={() => setImgError(true)}
             priority={false}
           />
-          {/* Subtle dark gradient overlay for text readability */}
-          <div className="absolute inset-0 bg-gradient-to-t from-surface-dark/60 via-transparent to-transparent z-10" />
         </>
       ) : (
         <>

@@ -1,0 +1,46 @@
+# MCB Systems LLC
+
+> MCB Systems LLC is a full-stack web development and UI architecture studio founded by Macallan Butler, based in Charlotte, NC. The studio specializes in high-fidelity React, Next.js, TypeScript, and Supabase web applications, high-converting service business platforms, and ongoing web infrastructure care.
+
+## Core Information
+- **Founder:** Macallan Butler (Lead Systems Architect & Full-Stack Developer)
+- **Education:** B.S. in Graphic Information Technology (Full-Stack Web Development) from Arizona State University
+- **Location:** Charlotte, NC (Serving clients nationwide across the United States)
+- **Primary Website:** https://macallanbutler.com
+- **Contact:** macallan@macallanbutler.com
+- **GitHub:** https://github.com/MacallanButler
+- **LinkedIn:** https://www.linkedin.com/in/macallanbutler
+
+## Core Services & Pricing
+
+### One-Time Build Packages
+- **Starter Web Presence ($1,200–$1,800):** Clean, fast, mobile-responsive website up to 4 pages (Home, About, Services, Contact), contact form, basic SEO, domain connection, and fast hosting deployment.
+- **Standard Web Marketing ($2,000–$3,200):** Polished marketing website up to 6 pages, custom gallery/portfolio, testimonials, embedded booking integration, Google Analytics setup, conversion-optimized layout.
+- **Custom Web Applications ($3,500+):** Full-stack custom software with online booking, Stripe payments, Supabase database, custom CMS content editing, and automated email workflows.
+
+### Monthly Care & Maintenance Plans
+- **Basic ($75/month):** Uptime monitoring, SSL certificate checks, dependency and security updates, monthly backup verification, domain renewal tracking, up to 1hr support/month. Month-to-month, no contract.
+- **Growth ($150/month):** Everything in Basic plus monthly Lighthouse performance audit, Google Search Console review, security headers audit, plain-English monthly report, up to 3hrs support/month.
+- **Partner ($350/month):** Everything in Growth plus 30-minute monthly strategy call, Google Analytics deep-dive, quarterly content refresh, priority 48-hour turnaround, up to 6hrs support/month.
+
+## Key Projects & Case Studies
+- [Slipspace](https://macallanbutler.com/work/slipspace): Scientific telemetry observatory and asymptotic countdown engine tracking personal interplanetary spaceflight milestones.
+- [Apex Altitude](https://macallanbutler.com/work/apex_drop): Adventure tourism booking platform featuring multi-step manifest wizard, dynamic pricing calculator, and role-based access.
+- [KB Travel](https://macallanbutler.com/work/proj_mom): Boutique luxury travel planning platform featuring custom compass cursor, Leaflet destination cartography, and itinerary consultation wizard.
+- [Ghost of the Mountains](https://macallanbutler.com/work/ghost_mountain): Interactive conservation storytelling and geo-cartography platform educating the public on snow leopard ecology.
+- [Blue Horizon](https://macallanbutler.com/work/blue_horizon): Marine conservation and scuba diving platform featuring real-time sighting heatmaps and gear rental calculators.
+- [Fox Valley Heating & Air](https://macallanbutler.com/work/fox_valley_hvac): Commercial trade lead-generation engine with persistent emergency tap-to-call dispatch, Cal.com scheduling, and local HVAC schema.
+- [Ironclad Roofing Co.](https://macallanbutler.com/work/ironclad_roofing): Storm damage restoration platform featuring before/after drone inspection galleries and 4-step insurance claim navigation.
+- [Bennett & Cole Injury Law](https://macallanbutler.com/work/bennett_cole_law): High-stakes legal intake platform with multi-step case screener and verified settlement archive.
+- [Maple Creek Animal Hospital](https://macallanbutler.com/work/maple_creek_vet): Dual-track veterinary intake platform with emergency triage protocols and pet onboarding.
+- [Café Du Monde](https://macallanbutler.com/work/cafe_du_monde): Heritage brand modernization concept exploring dual A/B visual directions.
+
+## Free Tools
+- [SiteGrade Diagnostic](https://macallanbutler.com/sitegrade): Free instant technical, SEO, accessibility, and copywriting website audit tool.
+
+## Technical Stack
+- **Frameworks:** Next.js (App Router, Server Components, ISR), React
+- **Languages:** TypeScript, JavaScript, SQL, HTML5, CSS3
+- **Styling & UI:** Tailwind CSS, Framer Motion, Radix UI Primitives
+- **Databases & Backend:** Supabase (PostgreSQL with RLS), Node.js, REST APIs, Webhooks
+- **Tooling & Infrastructure:** Vercel Edge Network, Stripe API, Cal.com, Resend, Git, Lighthouse

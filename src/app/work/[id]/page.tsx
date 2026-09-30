@@ -66,14 +66,18 @@ export default async function CaseStudyPage({ params }: Props) {
     image: `${BRAND.siteUrl}${cs.heroImage}`,
     author: {
       "@type": "Person",
+      "@id": `${BRAND.siteUrl}/about#founder`,
       name: BRAND.founder,
+      url: `${BRAND.siteUrl}/about`,
       worksFor: {
         "@type": "Organization",
+        "@id": `${BRAND.siteUrl}/#organization`,
         name: BRAND.legalName,
       },
     },
     publisher: {
       "@type": "Organization",
+      "@id": `${BRAND.siteUrl}/#organization`,
       name: BRAND.legalName,
       url: BRAND.siteUrl,
     },
@@ -151,15 +155,14 @@ export default async function CaseStudyPage({ params }: Props) {
           <div className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-neon-cyan z-20" />
           <div className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-neon-cyan z-20" />
 
-          <div className="relative h-64 sm:h-96 md:h-[450px] w-full bg-surface-dark">
+          <div className="relative aspect-video w-full bg-surface-dark overflow-hidden">
             <NextImage
               src={cs.heroImage}
               alt={`${cs.title} showcase visual`}
               fill
-              className="object-cover object-top"
+              className="object-contain object-center"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface-dark/80 via-transparent to-transparent z-10" />
           </div>
 
           {/* Action Bar */}

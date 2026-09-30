@@ -5,6 +5,7 @@ import { useRouter, usePathname } from "next/navigation";
 import { Sidebar } from "./Sidebar";
 import { Footer } from "./Footer";
 import { ScanlineOverlay } from "@/components/core/ScanlineOverlay";
+import { ScrollTelemetry } from "@/components/core/ScrollTelemetry";
 import { cn } from "@/lib/utils";
 
 const PAGES = ["/gigs", "/services", "/sitegrade", "/about", "/process", "/contact"];
@@ -88,6 +89,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             className="flex min-h-screen bg-surface-dark text-text-primary font-sans selection:bg-neon-cyan/30 selection:text-neon-cyan"
         >
             <ScanlineOverlay />
+            <ScrollTelemetry />
 
             {/* Background Grid */}
             <div

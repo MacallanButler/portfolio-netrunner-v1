@@ -58,6 +58,7 @@ export function ProjectModal() {
           {/* Modal Container */}
           <motion.div
             key="modal"
+            data-lenis-prevent
             className="fixed inset-2 md:inset-8 lg:inset-12 z-50 flex flex-col rounded-sm border border-neon-cyan/30 bg-surface-card overflow-hidden shadow-[0_0_60px_rgba(0,255,0,0.08)]"
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}

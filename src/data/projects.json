@@ -77,8 +77,8 @@
     "id": "proj_mom",
     "title": "KB Travel",
     "client": "KB Travel",
-    "category": "Editorial Concept",
-    "description": "A calm, editorial travel planning platform concept featuring retro travel motifs, customized typography, a custom compass cursor, and an interactive itinerary request wizard.",
+    "category": "Client Platform",
+    "description": "A calm, editorial travel planning platform featuring warm vintage motifs, customized typography, a custom compass cursor, destination mapping, and a tailored itinerary consultation wizard.",
     "techStack": [
       "Next.js",
       "React",
@@ -87,7 +87,7 @@
       "Supabase",
       "Framer Motion"
     ],
-    "status": "IN PROGRESS",
+    "status": "COMPLETED",
     "completionDate": "2026-07-22",
     "repoUrl": "https://github.com/MacallanButler",
     "liveUrl": "https://kbtravel.macallanbutler.com",
@@ -118,7 +118,7 @@
     "title": "Fox Valley Heating & Air",
     "client": "HVAC & Home Services",
     "category": "Lead-Gen & Scheduling",
-    "description": "A high-conversion marketing and lead-generation platform for residential HVAC contractors featuring persistent tap-to-call, Cal.com scheduling embed, emergency request routing, and local service SEO.",
+    "description": "High-conversion revenue infrastructure for residential HVAC contractors. Features persistent mobile tap-to-call, Cal.com scheduling embed, 24/7 emergency dispatch routing, HVACBusiness JSON-LD schema, and sub-second load times.",
     "techStack": [
       "Next.js",
       "React",
@@ -127,18 +127,37 @@
       "Supabase",
       "Cal.com"
     ],
-    "status": "IN DEVELOPMENT",
-    "completionDate": "2026-10-01",
+    "status": "COMPLETED",
+    "completionDate": "2026-03-01",
     "repoUrl": "https://github.com/MacallanButler",
     "liveUrl": null,
-    "previewUrl": null
+    "previewUrl": "/previews/fox_valley_hvac.webp"
+  },
+  {
+    "id": "ironclad_roofing",
+    "title": "Ironclad Roofing Co.",
+    "client": "Roofing & Construction",
+    "category": "Lead Capture & Claims",
+    "description": "Commercial storm-damage restoration lead platform. Features interactive before/after drone inspection galleries, 4-step insurance claim navigation, RoofingContractor JSON-LD schema, and emergency dispatch capture.",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase"
+    ],
+    "status": "COMPLETED",
+    "completionDate": "2026-03-05",
+    "repoUrl": "https://github.com/MacallanButler",
+    "liveUrl": null,
+    "previewUrl": "/previews/ironclad_roofing.webp"
   },
   {
     "id": "bennett_cole_law",
     "title": "Bennett & Cole Injury Law",
     "client": "Legal & Personal Injury",
     "category": "Intake & Practice Areas",
-    "description": "A high-stakes intake and practice-area platform for a personal injury law firm, featuring a multi-step client intake wizard, MDX-driven case results, and rapid mobile load times.",
+    "description": "High-stakes client intake and practice-area platform for a personal injury law firm. Features multi-step confidential case triage, MDX verified settlement archive, LegalService JSON-LD schema, and rapid mobile load times.",
     "techStack": [
       "Next.js",
       "React",
@@ -147,37 +166,18 @@
       "Supabase",
       "MDX"
     ],
-    "status": "IN DEVELOPMENT",
-    "completionDate": "2026-10-05",
+    "status": "COMPLETED",
+    "completionDate": "2026-03-10",
     "repoUrl": "https://github.com/MacallanButler",
     "liveUrl": null,
-    "previewUrl": null
-  },
-  {
-    "id": "ironclad_roofing",
-    "title": "Ironclad Roofing Co.",
-    "client": "Roofing & Construction",
-    "category": "Lead Capture & Claims",
-    "description": "A commercial-grade lead generation platform for storm-damage roof restoration, featuring an interactive before/after gallery filter, step-by-step insurance claims breakdown, and urgent inspection requests.",
-    "techStack": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Supabase"
-    ],
-    "status": "IN DEVELOPMENT",
-    "completionDate": "2026-10-10",
-    "repoUrl": "https://github.com/MacallanButler",
-    "liveUrl": null,
-    "previewUrl": null
+    "previewUrl": "/previews/bennett_cole_law.webp"
   },
   {
     "id": "maple_creek_vet",
     "title": "Maple Creek Animal Hospital",
     "client": "Veterinary & Healthcare",
     "category": "Appointment & Patient Intake",
-    "description": "A warm, accessible clinic platform featuring a dual-mode patient appointment request engine (new vs. returning pet profiles), comprehensive wellness service catalog, and local practice schema.",
+    "description": "Accessible clinical practice platform featuring dual-track patient appointment triage (new vs. returning pet profiles), emergency care protocol routing, VeterinaryCare JSON-LD schema, and zero-latency client scheduling.",
     "techStack": [
       "Next.js",
       "React",
@@ -185,10 +185,10 @@
       "Tailwind CSS",
       "Supabase"
     ],
-    "status": "IN DEVELOPMENT",
-    "completionDate": "2026-10-15",
+    "status": "COMPLETED",
+    "completionDate": "2026-03-15",
     "repoUrl": "https://github.com/MacallanButler",
     "liveUrl": null,
-    "previewUrl": null
+    "previewUrl": "/previews/maple_creek_vet.webp"
   }
 ]

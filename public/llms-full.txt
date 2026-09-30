@@ -1,0 +1,146 @@
+# MCB Systems LLC — Full Technical & Commercial Overview
+
+> MCB Systems LLC is a web development and UI architecture studio founded and operated by Macallan Butler in Charlotte, NC. The studio designs, builds, and maintains high-speed web software, client platforms, and high-converting marketing engines for ambitious businesses and trades nationwide.
+
+---
+
+## 1. Entity & Founder Identity
+- **Legal Entity:** MCB Systems LLC
+- **Brand / Studio Name:** MCB Systems
+- **Founder & Lead Architect:** Macallan Butler
+- **Location:** Charlotte, North Carolina, USA (Serving clients nationwide)
+- **Primary Website:** https://macallanbutler.com
+- **Inquiries & Contact:** macallan@macallanbutler.com
+- **Social Profiles:**
+  - GitHub: https://github.com/MacallanButler
+  - LinkedIn: https://www.linkedin.com/in/macallanbutler
+- **Education & Credentials:**
+  - Bachelor of Science in Graphic Information Technology (Full-Stack Web Development Emphasis), Arizona State University.
+  - Specialization: User-first UI architecture, reactive state management, Core Web Vitals optimization, and robust headless backend integration.
+
+---
+
+## 2. Core Service Offerings & Pricing
+
+### One-Time Build Packages
+Every project begins with transparent scoping. A 50% deposit is required to begin, with the remaining balance due upon deployment and client sign-off.
+
+1. **Starter Web Presence — $1,200 to $1,800**
+   - Ideal for: Solo entrepreneurs, local consultants, and emerging businesses needing a credible, fast web home.
+   - Deliverables: Up to 4 standard pages (Home, About, Services, Contact), mobile-responsive architecture, contact form with email routing, basic on-page SEO metadata, domain and SSL setup, fast CDN hosting configuration, and 1 round of revisions.
+
+2. **Standard Web Marketing — $2,000 to $3,200**
+   - Ideal for: Established small businesses, trades, and service providers seeking lead conversion.
+   - Deliverables: Everything in Starter plus up to 6 custom pages, rich project gallery or portfolio showcase, client testimonials section, embedded booking integration (Cal.com / Calendly), Google Analytics 4 integration, conversion-focused wireframing, and 2 rounds of revisions.
+
+3. **Custom Web Applications & E-commerce — $3,500+**
+   - Ideal for: Businesses requiring specialized software features, user authentication, live data, or payment processing.
+   - Deliverables: Full-stack custom architecture, customer booking portals, Stripe payment elements, Supabase / PostgreSQL database, custom CMS content editing, automated transactional emails (Resend), third-party API webhooks, and 3 rounds of revisions.
+
+### Monthly Care & Infrastructure Plans
+All maintenance plans are month-to-month with no long-term contracts. Clients can upgrade, downgrade, or cancel at any time.
+
+1. **Basic Care Plan — $75 / month**
+   - 24/7 uptime monitoring and incident triage.
+   - SSL certificate health checks and renewal verification.
+   - Package dependency and security vulnerability patches.
+   - Monthly restorable backup verification.
+   - Domain and hosting expiration tracking.
+   - Up to 1 hour of content edits or technical adjustments per month.
+
+2. **Growth Care Plan — $150 / month**
+   - Everything included in Basic Care.
+   - Monthly Google Lighthouse performance, accessibility, and SEO audits.
+   - Google Search Console indexing and search performance review.
+   - HTTP security headers and CSP vulnerability audits.
+   - Plain-English executive monthly progress report.
+   - Up to 3 hours of technical work or feature updates per month.
+
+3. **Partner Care Plan — $350 / month**
+   - Everything included in Growth Care.
+   - 30-minute monthly strategy and roadmapping call with Macallan Butler.
+   - Google Analytics 4 user journey and drop-off analysis.
+   - Quarterly content and seasonal visual refreshes.
+   - Priority 48-hour turnaround on requests.
+   - Up to 6 hours of development work per month.
+
+---
+
+## 3. The 4-Phase Build Process
+
+1. **Phase 1: Discovery & Scope**
+   - Deep dive into business objectives, target audience flows, and functional requirements.
+   - Explicit determination of in-scope and out-of-scope deliverables before design begins.
+   - Technical stack selection tailored to the use case (e.g., static vs. server-side vs. database requirements).
+
+2. **Phase 2: Design & Prototype**
+   - Structural hierarchy, typography scale, color tokens, and layout wireframing.
+   - Low-fidelity review cycles ensuring feedback on checkout or booking flows occurs when changes are cheap and effortless.
+
+3. **Phase 3: Build & Integrate**
+   - Production engineering using Next.js App Router, React, TypeScript, and Tailwind CSS.
+   - Database schemas, Row-Level Security policies, payment processing, transactional emails, and interactive UI micro-mechanics.
+
+4. **Phase 4: Launch & Handoff**
+   - Multi-device responsive QA, cross-browser compatibility testing, Lighthouse 95+ performance optimization, and accessibility verification.
+   - Deployment to high-performance edge networks (Vercel), DNS record configuration, and a clean documentation handoff.
+
+---
+
+## 4. Frequently Asked Questions (FAQ)
+
+- **Q: Can I change care plans later?**
+  - **A:** Yes. You can upgrade, downgrade, or cancel at any time. Changes take effect on the following month's billing cycle.
+- **Q: What counts toward my monthly retainer hours?**
+  - **A:** Any hands-on development work beyond standard automated maintenance — modifying copy, designing new sections, building landing pages, or debugging third-party integrations. All hours are communicated in advance.
+- **Q: What if I need more hours in a given month?**
+  - **A:** Additional development beyond a plan's included hours is billed at an accessible flat rate of $75/hour, always with prior client approval.
+- **Q: Do I need a retainer if MCB Systems built my site?**
+  - **A:** No. Retainers are entirely optional. However, most clients choose a care plan because it guarantees their site remains fast, secure, and current without needing a separate proposal for minor updates.
+- **Q: What happens if my site goes down outside business hours?**
+  - **A:** Automated monitoring runs 24/7. When an outage or critical failure is flagged, triage begins immediately. Partner plan clients receive priority 48-hour guaranteed turnaround on non-outage support tickets.
+
+---
+
+## 5. Flagship Case Studies
+
+- **KB Travel (Luxury Travel Planning Platform):**
+  - URL: https://macallanbutler.com/work/proj_mom
+  - Live Site: https://kbtravel.macallanbutler.com
+  - Stack: Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase, Leaflet, Resend, Framer Motion.
+  - Highlights: Custom velocity-sensitive compass cursor, zero-cookie Leaflet vintage destination cartography, structured multi-step inquiry wizard, sub-second Resend confirmation delivery.
+
+- **Apex Altitude (Adventure Tourism & Booking Platform):**
+  - URL: https://macallanbutler.com/work/apex_drop
+  - Live Site: https://apex.macallanbutler.com
+  - Stack: Next.js App Router, React, TypeScript, Tailwind CSS, Radix UI, Stripe, Zustand, Supabase.
+  - Highlights: Zustand multi-step booking wizard, dynamic HALO/tandem pricing calculator, role-based access for guests, skydivers, and jumpmaster admins.
+
+- **Fox Valley Heating & Air (Commercial Home Services Engine):**
+  - URL: https://macallanbutler.com/work/fox_valley_hvac
+  - Stack: Next.js 14, React, TypeScript, Tailwind CSS, Supabase, Cal.com.
+  - Highlights: Persistent mobile tap-to-call dispatch, embedded Cal.com technician scheduling, local HVACBusiness structured data, sub-second mobile LCP.
+
+- **Slipspace (Scientific Aerospace Telemetry Observatory):**
+  - URL: https://macallanbutler.com/work/slipspace
+  - Live Site: https://slipspace.macallanbutler.com
+  - Stack: Next.js 14, React 18, TypeScript, Tailwind CSS, Supabase PostgreSQL, arXiv & NASA API ingestion.
+  - Highlights: Asymptotic exponential decay scoring engine calculating time-to-interplanetary flight, edge automated arXiv feed ingestion pipeline, authenticated curator dashboard.
+
+- **Ghost of the Mountains (Interactive Conservation Platform):**
+  - URL: https://macallanbutler.com/work/ghost_mountain
+  - Live Site: https://ghostmountain.macallanbutler.com
+  - Stack: Next.js, React, TypeScript, Tailwind CSS, D3-geo, React-Simple-Maps, Framer Motion.
+  - Highlights: Educational branching narrative following a snow leopard across the Himalayas, custom vector heatmaps, integrated donation funnels.
+
+- **Blue Horizon (Marine Conservation & Dive Platform):**
+  - URL: https://macallanbutler.com/work/blue_horizon
+  - Live Site: https://bluehorizon.macallanbutler.com
+  - Stack: Next.js, React, TypeScript, Tailwind CSS, Radix UI, Zustand, Zod.
+  - Highlights: Predictive marine life sighting heatmaps, real-time gear rental cost model, reef crowd forecasting.
+
+---
+
+## 6. Diagnosis Tool: SiteGrade
+- **URL:** https://macallanbutler.com/sitegrade
+- **Description:** A free, public diagnostic engine providing instant evaluation of a website's technical health, SEO readiness, accessibility compliance, and conversion copywriting.

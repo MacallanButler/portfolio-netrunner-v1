@@ -277,6 +277,170 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     ],
     liveUrl: "https://cdm.macallanbutler.com",
     repoUrl: "https://github.com/MacallanButler"
+  },
+  fox_valley_hvac: {
+    id: "fox_valley_hvac",
+    title: "Fox Valley Heating & Air",
+    tagline: "Commercial HVAC Lead-Gen Engine & Emergency Dispatch Architecture",
+    client: "Fox Valley Heating & Air (Commercial Demo)",
+    sector: "Residential HVAC & Home Emergency Services",
+    timeline: "March 2026",
+    role: "Lead Systems Architect & Full-Stack Engineer",
+    techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Supabase", "Cal.com"],
+    heroImage: "/previews/fox_valley_hvac.webp",
+    overview: "Fox Valley Heating & Air is a purpose-built commercial revenue infrastructure flagship designed specifically for high-ticket residential HVAC contractors. Engineered around conversion velocity, the platform combines instant tap-to-call dispatch, dynamic service-area landing pages, automated lead capture into Supabase, and zero-friction appointment booking via Cal.com.",
+    challenge: "Residential HVAC contractors frequently spend between $45 and $85 per click on Google Local Services and Google Ads. However, up to 70% of inbound mobile visitors bounce without converting due to sluggish WordPress themes, unoptimized hero viewports lacking persistent call buttons, and opaque quote forms that fail to triage emergency furnace outages during extreme weather.",
+    architecture: {
+      framework: "Next.js 14 (App Router) + TypeScript + React Server Components",
+      database: "Supabase (PostgreSQL with RLS & Lead Notification Webhooks)",
+      styling: "Tailwind CSS with Mobile-First Sticky Action Bars",
+      deployment: "Vercel Edge Network + Cal.com Embedded Scheduling",
+      rationale: "Static generation of service catalog pages combined with server actions enables sub-second TTFB and zero layout shift on cellular connections, ensuring homeowners in an emergency heating or cooling crisis can connect to dispatch in seconds."
+    },
+    keyFeatures: [
+      {
+        title: "Persistent Emergency Tap-to-Call Matrix",
+        description: "A viewport-locked mobile utility bar displaying real-time dispatch availability, 24/7 emergency phone links with click tracking, and one-tap triage selection."
+      },
+      {
+        title: "Integrated Cal.com Multi-Tier Booking",
+        description: "Direct in-page appointment scheduling embed that syncs technician capacity, eliminating back-and-forth phone tag for routine seasonal tune-ups and inspections."
+      },
+      {
+        title: "Vertical LocalBusiness & HVACBusiness JSON-LD",
+        description: "Comprehensive structured data schemas defining service areas, accepted payment types, opening hours specifications, and emergency capabilities for Google local search dominance."
+      }
+    ],
+    performanceMetrics: [
+      { label: "Lighthouse Performance", value: "100/100", subtext: "Zero layout shift on mobile viewports" },
+      { label: "Mobile LCP", value: "0.7s", subtext: "Sub-second visual completion on 4G" },
+      { label: "Dispatch Triage Time", value: "< 30s", subtext: "From landing page to routed lead" }
+    ],
+    liveUrl: null,
+    repoUrl: "https://github.com/MacallanButler"
+  },
+  ironclad_roofing: {
+    id: "ironclad_roofing",
+    title: "Ironclad Roofing Co.",
+    tagline: "Storm Damage Restoration Platform & Interactive Claims Workflow",
+    client: "Ironclad Roofing Co. (Commercial Demo)",
+    sector: "Roofing, Storm Restoration & Exterior Construction",
+    timeline: "March 2026",
+    role: "Lead Systems Architect & UI Engineer",
+    techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    heroImage: "/previews/ironclad_roofing.webp",
+    overview: "Ironclad Roofing Co. is a high-authority conversion platform engineered for roofing contractors specializing in storm, hail, and wind damage restoration. The system solves customer skepticism by pairing verified drone inspection galleries with an educational 4-step insurance claim navigation engine and urgent inspection dispatch capture.",
+    challenge: "Following major hail or wind events, neighborhoods are inundated with aggressive out-of-state storm chasers. Legitimate local contractors struggle to establish immediate credibility, explain complex insurance claim adjuster workflows, and capture high-intent property owners before competitor sales reps canvas the area.",
+    architecture: {
+      framework: "Next.js 14 (App Router) + TypeScript + React Server Components",
+      database: "Supabase (PostgreSQL with Inspection Queue & RLS)",
+      styling: "Tailwind CSS with High-Contrast Industrial Slate & Amber Tokens",
+      deployment: "Vercel Edge Network",
+      rationale: "Pre-rendered static routing provides instant page transitions across extensive project portfolios, while client-side interactive before-and-after comparison sliders deliver visual proof of workmanship without heavy script overhead."
+    },
+    keyFeatures: [
+      {
+        title: "Interactive Storm Damage Inspection Gallery",
+        description: "Filterable before-and-after case gallery categorizing hail strikes, wind shear, aging shingles, and commercial flat roofs with granular damage details."
+      },
+      {
+        title: "4-Step Insurance Claims Navigation Wizard",
+        description: "A clear roadmap walking property owners through storm documentation, emergency tarping, adjuster walkthroughs, and zero-out-of-pocket restoration workflows."
+      },
+      {
+        title: "RoofingContractor Schema & Local Trust Markers",
+        description: "Rich structured data encoding manufacturer certifications (GAF, Owens Corning), license verification, bonded status, and lifetime workmanship warranties."
+      }
+    ],
+    performanceMetrics: [
+      { label: "Lighthouse Performance", value: "99/100", subtext: "Optimized WebP inspection imagery" },
+      { label: "Mobile LCP", value: "0.8s", subtext: "Near-instant mobile paint" },
+      { label: "Lead Qualification Rate", value: "4-Point", subtext: "Captures storm date, insurer, and damage type" }
+    ],
+    liveUrl: null,
+    repoUrl: "https://github.com/MacallanButler"
+  },
+  bennett_cole_law: {
+    id: "bennett_cole_law",
+    title: "Bennett & Cole Injury Law",
+    tagline: "High-Stakes Personal Injury Intake & Practice Area Platform",
+    client: "Bennett & Cole Injury Law (Commercial Demo)",
+    sector: "Legal Practice & Personal Injury Litigation",
+    timeline: "March 2026",
+    role: "Lead Systems Architect & Full-Stack Engineer",
+    techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Supabase", "MDX"],
+    heroImage: "/previews/bennett_cole_law.webp",
+    overview: "Bennett & Cole Injury Law is an elite legal intake and practice area engine designed to maximize retainer conversion for catastrophic injury, motor vehicle collision, and wrongful death litigation. Built with rigorous confidentiality standards, the platform features a multi-step case screener, structured settlement archive, and attorney credential verification.",
+    challenge: "Personal injury law firms face the most competitive customer acquisition economics on the web, often paying $150 to $300+ per click. Traditional law firm websites lose high-value cases through clunky, intimidating consultation forms, slow mobile performance, and vague disclaimers that scare away injured claimants.",
+    architecture: {
+      framework: "Next.js 14 (App Router) + TypeScript + React Server Components",
+      database: "Supabase (PostgreSQL with Encrypted Intake Storage & Webhooks)",
+      styling: "Tailwind CSS (Deep Navy & Champagne Gold Luxury Theme)",
+      deployment: "Vercel Edge Network",
+      rationale: "Next.js static generation ensures zero-latency access to MDX-driven settlement records and practice area deep-dives, while protected server actions route confidential case inquiries directly to intake specialists."
+    },
+    keyFeatures: [
+      {
+        title: "Confidential Multi-Step Case Screener",
+        description: "An empathetic, 3-step intake triage evaluating accident date, injury severity, medical treatment status, and insurance representation with zero legal jargon."
+      },
+      {
+        title: "MDX-Driven Verified Settlement Directory",
+        description: "A searchable catalog of seven-figure jury verdicts and confidential settlements categorized by accident type, liability issues, and damages recovered."
+      },
+      {
+        title: "LegalService & Attorney Schema Integration",
+        description: "Comprehensive JSON-LD schemas registering bar admissions, practice jurisdictions, peer ratings, and contingency fee guarantees with Google Knowledge Graph."
+      }
+    ],
+    performanceMetrics: [
+      { label: "Core Web Vitals", value: "100/100", subtext: "Clean semantic markup and zero hydration delay" },
+      { label: "Mobile LCP", value: "0.75s", subtext: "Frictionless on congested cellular networks" },
+      { label: "Intake Security", value: "End-to-End", subtext: "HTTPS TLS 1.3 encrypted submission pipeline" }
+    ],
+    liveUrl: null,
+    repoUrl: "https://github.com/MacallanButler"
+  },
+  maple_creek_vet: {
+    id: "maple_creek_vet",
+    title: "Maple Creek Animal Hospital",
+    tagline: "Dual-Track Veterinary Intake Platform & Emergency Triage Engine",
+    client: "Maple Creek Animal Hospital (Commercial Demo)",
+    sector: "Veterinary Medicine & Companion Animal Healthcare",
+    timeline: "March 2026",
+    role: "Lead Systems Architect & UI Engineer",
+    techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    heroImage: "/previews/maple_creek_vet.webp",
+    overview: "Maple Creek Animal Hospital is a warm, high-utility clinic platform crafted to streamline patient onboarding for companion animal practices. Features include a dual-track appointment request engine differentiating new puppy/kitten onboarding from established patient care, an urgent triage protocol banner, and detailed wellness plans.",
+    challenge: "Veterinary clinic reception desks are notoriously overwhelmed by phone inquiries for routine vaccinations and wellness exams, while pet owners facing acute emergencies struggle to find critical triage guidance and operating hours on outdated clinic websites.",
+    architecture: {
+      framework: "Next.js 14 (App Router) + TypeScript + React Server Components",
+      database: "Supabase (PostgreSQL with Pet Profile Intake Schemas)",
+      styling: "Tailwind CSS (Sage Green & Warm Cream Clinical Palette)",
+      deployment: "Vercel Edge Network",
+      rationale: "Static generation ensures instant access to emergency protocols and surgical prep instructions, while lightweight client form state manages species-specific health disclosures without server roundtrips."
+    },
+    keyFeatures: [
+      {
+        title: "Dual-Track Patient Intake Routing",
+        description: "Dedicated onboarding funnels distinguishing new pet medical history capture from routine wellness checkups and prescription refill requests."
+      },
+      {
+        title: "Urgent Emergency Protocol Banner",
+        description: "High-visibility emergency instructions detailing toxic ingestion procedures, after-hours trauma partner routing, and immediate stabilization phone links."
+      },
+      {
+        title: "VeterinaryCare & LocalBusiness Schema",
+        description: "Granular structured data specifying accepted animal species (canine, feline, exotic), on-site surgical capabilities, diagnostic equipment, and AAHA accreditation."
+      }
+    ],
+    performanceMetrics: [
+      { label: "Lighthouse Accessibility", value: "100/100", subtext: "WCAG AAA color contrast and screen-reader labels" },
+      { label: "Mobile LCP", value: "0.8s", subtext: "Instant render for panicked pet owners" },
+      { label: "Intake Completion Rate", value: "< 2 min", subtext: "Intuitive mobile-first step flow" }
+    ],
+    liveUrl: null,
+    repoUrl: "https://github.com/MacallanButler"
   }
 };
 

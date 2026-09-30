@@ -5,6 +5,7 @@ import { BRAND } from "@/lib/brand";
 import { Shell } from "@/components/layout/Shell";
 import { ProjectModalProvider } from "@/context/ProjectModalContext";
 import { ModalOrchestrator } from "@/components/core/ModalOrchestrator";
+import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -91,12 +92,14 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${jetbrainsMono.variable} antialiased bg-surface-dark text-text-primary selection:bg-neon-cyan/30 selection:text-neon-cyan`}
       >
+        <SmoothScrollProvider>
           <ProjectModalProvider>
             <Shell>
               {children}
             </Shell>
             <ModalOrchestrator />
           </ProjectModalProvider>
+        </SmoothScrollProvider>
 
         <Script
           async

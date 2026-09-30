@@ -14,8 +14,52 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": `About ${BRAND.founder} & ${BRAND.displayName}`,
+    "url": `${BRAND.siteUrl}/about`,
+    "description": `Professional biography, background, and technical philosophy of ${BRAND.founder}, founder and lead developer of ${BRAND.legalName}.`,
+    "mainEntity": {
+      "@type": "Person",
+      "@id": `${BRAND.siteUrl}/about#founder`,
+      "name": BRAND.founder,
+      "jobTitle": "Founder & Lead Developer",
+      "url": `${BRAND.siteUrl}/about`,
+      "image": `${BRAND.siteUrl}/icon.svg`,
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Arizona State University"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "@id": `${BRAND.siteUrl}/#organization`,
+        "name": BRAND.legalName
+      },
+      "sameAs": [
+        BRAND.socials.github,
+        BRAND.socials.linkedin
+      ],
+      "knowsAbout": [
+        "Web Development",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "UI Architecture",
+        "Full-Stack Engineering"
+      ],
+      "description": `${BRAND.founder} is a full-stack developer and UI architect based in Charlotte, NC, and the founder of ${BRAND.legalName}.`
+    }
+  };
+
   return (
-    <div className="space-y-4 md:space-y-6 w-full py-2 md:py-4 min-h-[calc(100vh-4rem)] lg:min-h-[calc(100vh-10rem)] flex flex-col justify-between overflow-hidden">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <div className="space-y-4 md:space-y-6 w-full py-2 md:py-4 min-h-[calc(100vh-4rem)] lg:min-h-[calc(100vh-10rem)] flex flex-col justify-between overflow-hidden">
       <div className="space-y-4 md:space-y-6">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-2.5 border-b border-white/10 pb-4">
@@ -54,5 +98,6 @@ export default function AboutPage() {
       {/* CTA */}
       <SecureCTA location="about" title="Ready to start?" description="Have a project in mind? Let's scope it." buttonText="Get in touch" hideOnMobile={false} />
     </div>
+    </>
   );
 }

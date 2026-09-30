@@ -17,23 +17,45 @@ export default function Page() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": `${BRAND.siteUrl}/#website`,
+        "url": BRAND.siteUrl,
+        "name": BRAND.displayName,
+        "description": `${BRAND.legalName} is a web development and UI architecture studio founded by ${BRAND.founder}.`,
+        "publisher": {
+          "@type": "Organization",
+          "@id": `${BRAND.siteUrl}/#organization`
+        }
+      },
+      {
         "@type": "Organization",
         "@id": `${BRAND.siteUrl}/#organization`,
         "name": BRAND.legalName,
+        "alternateName": BRAND.displayName,
         "url": BRAND.siteUrl,
+        "logo": `${BRAND.siteUrl}/icon.svg`,
         "founder": {
           "@type": "Person",
-          "@id": `${BRAND.siteUrl}/#founder`,
+          "@id": `${BRAND.siteUrl}/about#founder`,
           "name": BRAND.founder
         },
-        "email": BRAND.contactEmail
+        "email": BRAND.contactEmail,
+        "knowsAbout": [
+          "Web Development",
+          "React",
+          "Next.js",
+          "UI Architecture",
+          "Full-Stack Engineering",
+          "Search Engine Optimization",
+          "Performance Optimization"
+        ]
       },
       {
         "@type": "Person",
-        "@id": `${BRAND.siteUrl}/#founder`,
+        "@id": `${BRAND.siteUrl}/about#founder`,
         "name": BRAND.founder,
         "jobTitle": "Founder & Lead Developer",
-        "url": BRAND.siteUrl,
+        "url": `${BRAND.siteUrl}/about`,
         "image": `${BRAND.siteUrl}/icon.svg`,
         "sameAs": [
           BRAND.socials.github,
