@@ -268,8 +268,8 @@ export default function ServicesClient() {
             SYSTEM: Online
           </span>
         </div>
-        <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mb-4 text-white leading-tight">
-          <GlitchText text="Websites that work as hard as you do." />
+        <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tighter mb-4 text-white leading-tight">
+          <GlitchText text={"Websites that work\nas hard as you do."} />
         </h1>
         <p className="text-text-muted font-mono text-sm max-w-2xl leading-relaxed">
           Builds, redesigns, SEO, and ongoing care — scoped honestly, priced transparently, no long-term contracts required.

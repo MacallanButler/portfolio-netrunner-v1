@@ -28,6 +28,9 @@ export function GlitchText({ text, className, hover = true }: GlitchTextProps) {
                         if (index < iteration) {
                             return text[index];
                         }
+                        if (/\s/.test(char)) {
+                            return char;
+                        }
                         return GLITCH_CHARS[Math.floor(Math.random() * GLITCH_CHARS.length)];
                     })
                     .join("")
@@ -50,7 +53,7 @@ export function GlitchText({ text, className, hover = true }: GlitchTextProps) {
 
     return (
         <span
-            className={cn("inline-block font-mono tracking-normal", className)}
+            className={cn("inline-block font-mono tracking-normal whitespace-pre-line", className)}
             onMouseEnter={hover ? glitch : undefined}
             aria-label={text}
         >
