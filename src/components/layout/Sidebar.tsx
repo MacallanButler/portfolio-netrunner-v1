@@ -102,13 +102,13 @@ export function Sidebar() {
         <>
             {/* Mobile Top Navigation Bar */}
             <header className="fixed top-0 inset-x-0 h-14 bg-surface-dark/90 backdrop-blur-md border-b border-white/10 z-40 flex items-center justify-between px-4 md:hidden">
-                <Link href="/" onClick={() => setIsOpen(false)} className="text-base font-bold tracking-tighter hover:text-neon-cyan transition-colors">
+                <Link href="/" onClick={() => setIsOpen(false)} className="text-base font-bold tracking-tighter hover:text-neon-green transition-colors">
                     <GlitchText text="MCB_SYSTEMS" />
                 </Link>
                 <button
                     onClick={() => setIsOpen(!isOpen)}
                     aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-                    className="p-1.5 border border-neon-cyan text-neon-cyan bg-surface-card hover:bg-neon-cyan/10 transition-colors"
+                    className="p-1.5 border border-neon-green text-neon-green bg-surface-card hover:bg-neon-green/10 transition-colors"
                 >
                     {isOpen ? <X size={20} /> : <Menu size={20} />}
                 </button>
@@ -128,7 +128,7 @@ export function Sidebar() {
                     {/* Header */}
                     <div className="p-6 border-b border-white/10 relative z-10 flex items-center justify-between">
                         <Link href="/" onClick={() => setIsOpen(false)}>
-                            <div className="text-xl font-bold tracking-tighter hover:text-neon-cyan transition-colors cursor-pointer">
+                            <div className="text-xl font-bold tracking-tighter hover:text-neon-green transition-colors cursor-pointer">
                                 <GlitchText text="MCB_SYSTEMS" />
                             </div>
                         </Link>
@@ -154,7 +154,7 @@ export function Sidebar() {
                                     className={cn(
                                         "group flex items-center gap-4 px-4 py-3 text-sm font-mono tracking-wider transition-all duration-300 border-l-2",
                                         isActive
-                                            ? "border-neon-cyan bg-neon-cyan/5 text-neon-cyan"
+                                            ? "border-neon-green bg-neon-green/5 text-neon-green"
                                             : "border-transparent text-text-muted hover:text-text-primary hover:bg-white/5 hover:border-white/20"
                                     )}
                                     onClick={() => {
@@ -162,12 +162,12 @@ export function Sidebar() {
                                         trackNavClick(item.name.toLowerCase());
                                     }}
                                 >
-                                    <Icon size={18} className={cn("transition-colors", isActive ? "text-neon-cyan" : "text-text-muted group-hover:text-text-primary")} />
+                                    <Icon size={18} className={cn("transition-colors", isActive ? "text-neon-green" : "text-text-muted group-hover:text-text-primary")} />
                                     <ScrambleText text={item.name} />
                                     {isActive && (
                                         <motion.div
                                             layoutId="sidebar-active"
-                                            className="absolute right-4 w-1.5 h-1.5 bg-neon-cyan rounded-full shadow-[0_0_10px_#00FFFF]"
+                                            className="absolute right-4 w-1.5 h-1.5 bg-neon-green rounded-full shadow-[0_0_10px_#00FFFF]"
                                         />
                                     )}
                                 </Link>
@@ -184,11 +184,11 @@ export function Sidebar() {
                             </div>
                             <div className="w-full h-1 bg-surface-dark overflow-hidden">
                                 <div
-                                    className="h-full w-full bg-neon-cyan/50 transition-transform duration-1000 origin-left"
+                                    className="h-full w-full bg-neon-green/50 transition-transform duration-1000 origin-left"
                                     style={{ transform: `scaleX(${Math.max(0, Math.min(1, Number(progress) / 100))})` }}
                                 />
                             </div>
-                            <span className="text-[9px] font-mono text-text-muted/80 block leading-tight">
+                            <span className="text-xs font-mono text-text-muted/80 block leading-tight">
                                 Visit core site sectors to sync site data link
                             </span>
 
@@ -197,12 +197,12 @@ export function Sidebar() {
                                 <span>{formatTime(sessionTime)}</span>
                             </div>
                             <div className="w-full h-1 bg-surface-dark overflow-hidden">
-                                <div className="h-full bg-neon-cyan/30 animate-pulse w-full" />
+                                <div className="h-full bg-neon-green/30 w-full" />
                             </div>
 
-                            <div className="pt-4 flex items-center justify-between text-[10px] text-text-muted uppercase tracking-widest border-t border-white/5 mt-4">
+                            <div className="pt-4 flex items-center justify-between text-xs text-text-muted uppercase tracking-wider border-t border-white/5 mt-4">
                                 <span>Status:</span>
-                                <span className="text-neon-cyan animate-pulse">Online</span>
+                                <span className="text-neon-green">Online</span>
                             </div>
                         </div>
                     </div>

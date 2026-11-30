@@ -46,12 +46,12 @@ export function ProjectImage({ id, title, className }: ProjectImageProps) {
             }}
           />
           <div className="relative z-0 flex flex-col items-center justify-center h-full min-h-[200px] text-center px-4 gap-2">
-            <span className="font-mono text-[10px] text-neon-cyan/50 uppercase tracking-[0.2em]">
+            <span className="font-mono text-xs text-neon-green/50 uppercase tracking-wider">
               {project?.status === "IN DEVELOPMENT" ? "IN_DEVELOPMENT // QUEUED" : "ASSET_PENDING"}
             </span>
             <span className="font-mono text-xs text-white/40 font-medium">{title}</span>
             {project?.status === "IN DEVELOPMENT" && (
-              <span className="font-mono text-[9px] text-yellow-500/70 uppercase tracking-widest border border-yellow-500/20 px-2 py-0.5 rounded bg-yellow-500/5">
+              <span className="font-mono text-xs text-yellow-500/70 uppercase tracking-wider border border-yellow-500/20 px-2 py-0.5 rounded bg-yellow-500/5">
                 Target Build Q4 2026
               </span>
             )}
@@ -60,10 +60,10 @@ export function ProjectImage({ id, title, className }: ProjectImageProps) {
       )}
 
       {/* Corner accents always on top */}
-      <div className="absolute top-0 left-0 h-4 w-4 border-t-2 border-l-2 border-neon-cyan z-20 opacity-70" />
-      <div className="absolute top-0 right-0 h-4 w-4 border-t-2 border-r-2 border-neon-cyan z-20 opacity-70" />
-      <div className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-neon-cyan z-20 opacity-70" />
-      <div className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-neon-cyan z-20 opacity-70" />
+      <div className="absolute top-0 left-0 h-4 w-4 border-t-2 border-l-2 border-neon-green z-20 opacity-70" />
+      <div className="absolute top-0 right-0 h-4 w-4 border-t-2 border-r-2 border-neon-green z-20 opacity-70" />
+      <div className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-neon-green z-20 opacity-70" />
+      <div className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-neon-green z-20 opacity-70" />
     </div>
   );
 }

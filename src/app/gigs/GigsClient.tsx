@@ -159,7 +159,7 @@ function FlagshipCardItem({
         y: { type: "spring", stiffness: 320, damping: 22 },
         opacity: { duration: 0.45 },
       }}
-      className="group cursor-pointer no-underline relative overflow-hidden rounded-sm border border-neon-cyan/30 bg-surface-card shadow-xl flex flex-col h-full"
+      className="group cursor-pointer no-underline relative overflow-hidden rounded-sm border border-neon-green/30 bg-surface-card shadow-xl flex flex-col h-full"
     >
       {/* Dynamic Cursor Proximity Glow */}
       <div
@@ -170,15 +170,15 @@ function FlagshipCardItem({
       />
 
       {/* Cyber Corner HUD Brackets */}
-      <div className="absolute top-0 left-0 h-3 w-3 border-t-2 border-l-2 border-neon-cyan z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
-      <div className="absolute top-0 right-0 h-3 w-3 border-t-2 border-r-2 border-neon-cyan z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
-      <div className="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-neon-cyan z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
-      <div className="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-neon-cyan z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute top-0 left-0 h-3 w-3 border-t-2 border-l-2 border-neon-green z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute top-0 right-0 h-3 w-3 border-t-2 border-r-2 border-neon-green z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute bottom-0 left-0 h-3 w-3 border-b-2 border-l-2 border-neon-green z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute bottom-0 right-0 h-3 w-3 border-b-2 border-r-2 border-neon-green z-20 opacity-80 group-hover:opacity-100 transition-opacity" />
 
       {/* Tactical Top Bar */}
-      <div className="flex items-center justify-between px-4 py-2 border-b border-white/10 bg-black/40 text-[10px] font-mono tracking-wider relative z-10">
-        <div className="flex items-center gap-1.5 text-neon-cyan font-bold">
-          <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+      <div className="flex items-center justify-between px-4 py-2 border-b border-white/10 bg-black/40 text-xs font-mono tracking-wider relative z-10">
+        <div className="flex items-center gap-1.5 text-neon-green font-bold">
+          <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
           <span>FLAGSHIP // {config?.flagshipNum || "01"}</span>
         </div>
         <div className="text-white/60 uppercase">
@@ -197,7 +197,7 @@ function FlagshipCardItem({
       <div className="flex flex-col flex-1 p-5 space-y-4 bg-surface-card text-white relative z-10">
         <div className="space-y-1">
           <div className="flex items-start justify-between gap-2">
-            <h3 className="text-xl font-bold text-white group-hover:text-neon-cyan transition-colors">
+            <h3 className="text-xl font-bold text-white group-hover:text-neon-green transition-colors">
               {project.title}
             </h3>
             <SystemBadge label={project.category} status={config?.badgeStatus || "neutral"} />
@@ -217,8 +217,8 @@ function FlagshipCardItem({
           <div className="grid grid-cols-2 gap-2 py-2 border-y border-white/5">
             {config.metrics.map((metric, i) => (
               <div key={i} className="flex flex-col bg-white/[0.03] p-1.5 rounded border border-white/5 font-mono">
-                <span className="text-[9px] text-white/40 uppercase tracking-widest">{metric.label}</span>
-                <span className="text-sm font-bold text-neon-cyan">{metric.value}</span>
+                <span className="text-xs text-white/40 uppercase tracking-wider">{metric.label}</span>
+                <span className="text-sm font-bold text-neon-green">{metric.value}</span>
               </div>
             ))}
           </div>
@@ -231,7 +231,7 @@ function FlagshipCardItem({
             return (
               <span
                 key={tech}
-                className="text-[9px] font-mono px-2 py-0.5 rounded border tracking-wider"
+                className="text-xs font-mono px-2 py-0.5 rounded border tracking-wider"
                 style={{
                   backgroundColor: colors.bg,
                   color: colors.text,
@@ -245,9 +245,9 @@ function FlagshipCardItem({
         </div>
 
         {/* Tactical Footer CTA */}
-        <div className="mt-auto pt-3 flex items-center justify-between font-mono text-[10px] text-text-muted group-hover:text-neon-cyan transition-colors border-t border-white/5">
+        <div className="mt-auto pt-3 flex items-center justify-between font-mono text-xs text-text-muted group-hover:text-neon-green transition-colors border-t border-white/5">
           <span className="flex items-center gap-1.5">
-            <span className="w-1 h-1 rounded-full bg-neon-cyan animate-pulse" />
+            <span className="w-1 h-1 rounded-full bg-neon-green" />
             <span>INSPECT SPEC &amp; CASE STUDY</span>
           </span>
           <span className="group-hover:translate-x-1 transition-transform">→</span>
@@ -310,10 +310,10 @@ function ProjectCardItem({
       />
 
       {/* Corner Accents */}
-      <div className="absolute top-0 left-0 h-2 w-2 border-t-2 border-l-2 border-neon-cyan opacity-30 group-hover:opacity-100 transition-opacity z-10" />
-      <div className="absolute top-0 right-0 h-2 w-2 border-t-2 border-r-2 border-neon-cyan opacity-30 group-hover:opacity-100 transition-opacity z-10" />
-      <div className="absolute bottom-0 left-0 h-2 w-2 border-b-2 border-l-2 border-neon-cyan opacity-30 group-hover:opacity-100 transition-opacity z-10" />
-      <div className="absolute bottom-0 right-0 h-2 w-2 border-b-2 border-r-2 border-neon-cyan opacity-30 group-hover:opacity-100 transition-opacity z-10" />
+      <div className="absolute top-0 left-0 h-2 w-2 border-t-2 border-l-2 border-neon-green opacity-30 group-hover:opacity-100 transition-opacity z-10" />
+      <div className="absolute top-0 right-0 h-2 w-2 border-t-2 border-r-2 border-neon-green opacity-30 group-hover:opacity-100 transition-opacity z-10" />
+      <div className="absolute bottom-0 left-0 h-2 w-2 border-b-2 border-l-2 border-neon-green opacity-30 group-hover:opacity-100 transition-opacity z-10" />
+      <div className="absolute bottom-0 right-0 h-2 w-2 border-b-2 border-r-2 border-neon-green opacity-30 group-hover:opacity-100 transition-opacity z-10" />
 
       {/* Project Image */}
       <ProjectImage id={project.id} title={project.title} className="aspect-video relative z-10" />
@@ -321,7 +321,7 @@ function ProjectCardItem({
       {/* Card Body */}
       <div className="flex flex-col flex-1 p-6 space-y-4 bg-surface-card text-white relative z-10">
         <div className="flex justify-between items-start gap-2">
-          <h3 className="text-xl font-bold text-white group-hover:text-neon-cyan transition-colors">
+          <h3 className="text-xl font-bold text-white group-hover:text-neon-green transition-colors">
             {project.title}
           </h3>
           <div className="flex items-center gap-1.5 flex-wrap justify-end">
@@ -349,7 +349,7 @@ function ProjectCardItem({
             return (
               <span
                 key={tech}
-                className="text-[10px] font-mono px-2 py-1 rounded border tracking-wider"
+                className="text-xs font-mono px-2 py-1 rounded border tracking-wider"
                 style={{
                   backgroundColor: colors.bg,
                   color: colors.text,
@@ -363,13 +363,13 @@ function ProjectCardItem({
         </div>
 
         {/* Open Hint */}
-        <div className="mt-auto pt-2 flex items-center justify-between font-mono text-[10px] text-text-muted group-hover:text-neon-cyan/60 transition-colors">
+        <div className="mt-auto pt-2 flex items-center justify-between font-mono text-xs text-text-muted group-hover:text-neon-green/60 transition-colors">
           <div className="flex items-center gap-2">
-            <span className="inline-block w-1 h-1 bg-current rounded-full animate-pulse" />
+            <span className="inline-block w-1 h-1 bg-current rounded-full" />
             <span>{project.status === "IN DEVELOPMENT" ? "SPEC & ROADMAP" : "CLICK TO EXPAND"}</span>
           </div>
           {project.status === "IN DEVELOPMENT" ? (
-            <span className="text-[9px] uppercase tracking-wider text-yellow-500/80 font-mono">
+            <span className="text-xs uppercase tracking-wider text-yellow-500/80 font-mono">
               [ QUEUED_BUILD ]
             </span>
           ) : (
@@ -414,8 +414,8 @@ export default function GigsClient() {
       {/* ── HEADER ── */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
         <div>
-          <div className="flex items-center gap-2 mb-2 font-mono text-xs text-neon-cyan/80">
-            <span className="w-2 h-2 rounded-full bg-neon-cyan animate-pulse" />
+          <div className="flex items-center gap-2 mb-2 font-mono text-xs text-neon-green/80">
+            <span className="w-2 h-2 rounded-full bg-neon-green" />
             <span>OPERATIONAL_CATALOG // VERSION_2.4</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tighter mb-2">
@@ -430,7 +430,7 @@ export default function GigsClient() {
             TOTAL SYSTEMS: <span className="text-white font-bold">{projectsData.length} ACTIVE</span>
           </div>
           <div>
-            PRIMARY FOCUS: <span className="text-neon-cyan">LOCAL REVENUE &amp; FULL-STACK APPS</span>
+            PRIMARY FOCUS: <span className="text-neon-green">LOCAL REVENUE &amp; FULL-STACK APPS</span>
           </div>
         </div>
       </div>
@@ -439,7 +439,7 @@ export default function GigsClient() {
       <section className="space-y-5">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <div>
-            <div className="font-mono text-[11px] text-neon-cyan/80 uppercase tracking-widest mb-1">
+            <div className="font-mono text-xs text-neon-green/80 uppercase tracking-wider mb-1">
               {"// 01_CROWNING_OPERATIONS"}
             </div>
             <h2 className="text-2xl font-bold text-white tracking-tight">Flagship Deployments</h2>
@@ -447,7 +447,7 @@ export default function GigsClient() {
               Three divergent builds representing our engineering ceiling, commercial conversion architecture, and interactive storytelling craft.
             </p>
           </div>
-          <div className="font-mono text-[10px] text-text-muted/60 uppercase">
+          <div className="font-mono text-xs text-text-muted/60 uppercase">
             [ SELECT_CARD_TO_INSPECT ]
           </div>
         </div>
@@ -476,22 +476,22 @@ export default function GigsClient() {
                     className={cn(
                       "relative font-mono text-xs px-3 py-1.5 rounded-sm transition-colors whitespace-nowrap flex items-center gap-2 cursor-pointer border",
                       isActive
-                        ? "text-neon-cyan font-bold border-neon-cyan/60"
+                        ? "text-neon-green font-bold border-neon-green/60"
                         : "text-text-muted hover:text-white hover:bg-white/5 border-transparent"
                     )}
                   >
                     {isActive && (
                       <motion.div
                         layoutId="activeFilterHUD"
-                        className="absolute inset-0 bg-neon-cyan/10 rounded-sm -z-0"
+                        className="absolute inset-0 bg-neon-green/10 rounded-sm -z-0"
                         transition={{ type: "spring", stiffness: 400, damping: 30 }}
                       />
                     )}
                     <span className="relative z-10">{tab.label}</span>
                     <span
                       className={cn(
-                        "relative z-10 text-[10px] px-1 rounded font-mono",
-                        isActive ? "bg-neon-cyan/20 text-neon-cyan" : "bg-white/5 text-text-muted"
+                        "relative z-10 text-xs px-1 rounded font-mono",
+                        isActive ? "bg-neon-green/20 text-neon-green" : "bg-white/5 text-text-muted"
                       )}
                     >
                       [{tab.count.toString().padStart(2, "0")}]
@@ -502,8 +502,8 @@ export default function GigsClient() {
             </div>
 
             {/* Live Filter Metric */}
-            <div className="hidden lg:flex items-center gap-2 font-mono text-[11px] text-text-muted/70">
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+            <div className="hidden lg:flex items-center gap-2 font-mono text-xs text-text-muted/70">
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-neon-green" />
               <span>
                 INDEXING {filteredProjects.length} OF {projectsData.length} TOTAL DEPLOYS
               </span>
@@ -511,7 +511,7 @@ export default function GigsClient() {
           </div>
 
           {/* Tactical Readout Status Line */}
-          <div className="font-mono text-[11px] text-text-muted/65 mt-2 hidden sm:block border-t border-white/5 pt-2 truncate">
+          <div className="font-mono text-xs text-text-muted/65 mt-2 hidden sm:block border-t border-white/5 pt-2 truncate">
             &gt; FILTER_LOG: {currentTabMeta.description}
           </div>
         </div>

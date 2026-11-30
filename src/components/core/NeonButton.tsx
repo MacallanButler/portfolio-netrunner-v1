@@ -10,7 +10,7 @@ interface NeonButtonProps extends HTMLMotionProps<"button"> {
 
 export function NeonButton({ variant = "primary", className, children, onClick, ...props }: NeonButtonProps) {
     const variants = {
-        primary: "border-neon-cyan text-neon-cyan hover:bg-neon-cyan/10 hover:shadow-[0_0_20px_rgba(0,255,255,0.4)]",
+        primary: "border-neon-green text-neon-green hover:bg-neon-green/10 hover:shadow-[0_0_20px_rgba(0,255,255,0.4)]",
         secondary: "border-text-muted text-text-muted hover:border-white hover:text-white hover:bg-white/5",
         danger: "border-neon-red text-neon-red hover:bg-neon-red/10 hover:shadow-[0_0_20px_rgba(255,0,60,0.4)]",
     };

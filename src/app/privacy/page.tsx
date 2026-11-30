@@ -17,12 +17,12 @@ export default function PrivacyPage() {
       {/* Header */}
       <div className="border-b border-white/10 pb-6">
         <div className="flex items-center gap-2 mb-2">
-          <span className="font-mono text-[10px] text-text-muted uppercase tracking-widest">
+          <span className="font-mono text-xs text-text-muted uppercase tracking-wider">
             LEGAL_OS {"//"} PROTOCOL_PRIVACY
           </span>
-          <span className="text-white/20 font-mono text-[10px]">|</span>
-          <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+          <span className="text-white/20 font-mono text-xs">|</span>
+          <span className="font-mono text-xs text-neon-green uppercase tracking-wider flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
             STATUS: Active
           </span>
         </div>
@@ -36,15 +36,15 @@ export default function PrivacyPage() {
 
       {/* Overview Card */}
       <HoloCard className="p-6 space-y-3">
-        <span className="text-[10px] font-mono text-neon-cyan tracking-widest uppercase block">
+        <span className="text-xs font-mono text-neon-green tracking-wider uppercase block">
           {"// DATA_CONTROLLER_DESIGNATION"}
         </span>
         <p className="text-xs md:text-sm text-text-muted font-sans leading-relaxed">
-          This Privacy Policy outlines how <strong className="text-white">{BRAND.legalName}</strong> (&ldquo;MCB Systems&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), operating <a href={BRAND.siteUrl} className="text-neon-cyan hover:underline">{BRAND.siteUrl}</a>, collects, uses, processes, and safeguards personal information gathered through our website, contact systems, and web auditing services.
+          This Privacy Policy outlines how <strong className="text-white">{BRAND.legalName}</strong> (&ldquo;MCB Systems&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), operating <a href={BRAND.siteUrl} className="text-neon-green hover:underline">{BRAND.siteUrl}</a>, collects, uses, processes, and safeguards personal information gathered through our website, contact systems, and web auditing services.
         </p>
         <p className="text-xs md:text-sm text-text-muted font-sans leading-relaxed">
           For any questions, requests, or privacy inquiries, contact the data controller directly at{" "}
-          <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-cyan hover:underline font-mono">
+          <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-green hover:underline font-mono">
             {BRAND.contactEmail}
           </a>.
         </p>
@@ -55,21 +55,21 @@ export default function PrivacyPage() {
         {/* Section 1 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">01.</span> Information We Collect
+            <span className="text-neon-green text-xs">01.</span> Information We Collect
           </h2>
           <p>
             We collect information that you directly provide to us, as well as diagnostic and analytical telemetry generated during your use of our site:
           </p>
           <ul className="list-disc pl-5 space-y-2 font-mono text-xs text-white/80">
             <li>
-              <strong className="text-white">Contact Form Inquiries:</strong> When you submit a transmission via our communications channel (<code className="text-neon-cyan">/contact</code>), we collect your name (operator identification tag), email address, message body, and optional package/service selection.
+              <strong className="text-white">Contact Form Inquiries:</strong> When you submit a transmission via our communications channel (<code className="text-neon-green">/contact</code>), we collect your name (operator identification tag), email address, message body, and optional package/service selection.
             </li>
             <li>
-              <strong className="text-white">SiteGrade Diagnostic Inputs:</strong> When utilizing our automated website audit utility (<code className="text-neon-cyan">/sitegrade</code>), we process the target URL you provide, the resulting technical performance and SEO metrics, and any recipient email address entered for report delivery.
+              <strong className="text-white">SiteGrade Diagnostic Inputs:</strong> When utilizing our automated website audit utility (<code className="text-neon-green">/sitegrade</code>), we process the target URL you provide, the resulting technical performance and SEO metrics, and any recipient email address entered for report delivery.
             </li>
             <li>
               <strong className="text-white">Google Analytics 4 (GA4) Telemetry:</strong> We collect aggregated usage data, device hardware characteristics, browser types, operating systems, session duration, and specific user engagement events, including:
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-2 font-mono text-[10px] text-neon-cyan/90 bg-surface-card p-3 rounded border border-white/5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-2 font-mono text-xs text-neon-green/90 bg-surface-card p-3 rounded border border-white/5">
                 <span>&bull; submit_contact</span>
                 <span>&bull; inquire_tier</span>
                 <span>&bull; cta_click</span>
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
         {/* Section 2 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">02.</span> Third-Party Processors & Infrastructure
+            <span className="text-neon-green text-xs">02.</span> Third-Party Processors & Infrastructure
           </h2>
           <p>
             We do not sell, rent, or monetize your personal information. Data collected is transferred solely to verified third-party technical infrastructure essential for delivering our services:
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
         {/* Section 3 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">03.</span> Cookies & Tracking Technologies
+            <span className="text-neon-green text-xs">03.</span> Cookies & Tracking Technologies
           </h2>
           <p>
             Our site utilizes first-party cookies and storage identifiers via Google Analytics 4 to distinguish individual visitor sessions and gauge interaction patterns. We do not run third-party advertising networks or behavioral remarketing pixels.
@@ -119,7 +119,7 @@ export default function PrivacyPage() {
         {/* Section 4 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">04.</span> Data Retention & Rights
+            <span className="text-neon-green text-xs">04.</span> Data Retention & Rights
           </h2>
           <p>
             We retain contact submissions and client inquiry payloads only for as long as necessary to conduct ongoing business communications, execute contracted development projects, or comply with standard legal recordkeeping requirements. Diagnostic reports and temporary audit caches are periodically pruned.
@@ -128,16 +128,16 @@ export default function PrivacyPage() {
             You retain the right to inspect, verify, update, or request the permanent deletion of any personal information we hold concerning you. To execute a data deletion or access request, please contact:
           </p>
           <div className="font-mono text-xs bg-surface-card p-4 rounded border border-white/10 text-white">
-            <p className="text-neon-cyan font-bold mb-1">{BRAND.legalName}</p>
+            <p className="text-neon-green font-bold mb-1">{BRAND.legalName}</p>
             <p>Attention: Privacy Administration</p>
-            <p>Email: <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-cyan underline">{BRAND.contactEmail}</a></p>
+            <p>Email: <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-green underline">{BRAND.contactEmail}</a></p>
           </div>
         </section>
 
         {/* Section 5 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">05.</span> Security Protocol
+            <span className="text-neon-green text-xs">05.</span> Security Protocol
           </h2>
           <p>
             We deploy technical safeguards to protect all submitted data, including TLS 1.3 encryption in transit, strict HTTP Content Security Policies (CSP), frame denial protections, and secured environment variables for server credentials.

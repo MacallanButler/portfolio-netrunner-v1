@@ -86,7 +86,7 @@ export function ScrollTelemetry() {
       {/* Mobile Top Hairline Progress Bar */}
       <div className="fixed top-0 left-0 right-0 h-[2px] z-50 pointer-events-none md:hidden bg-white/5">
         <motion.div
-          className="h-full bg-neon-cyan origin-left shadow-[0_0_8px_var(--neon-cyan)]"
+          className="h-full bg-neon-green origin-left shadow-[0_0_8px_var(--neon-green)]"
           style={{ scaleX: smoothProgress }}
         />
       </div>
@@ -97,7 +97,7 @@ export function ScrollTelemetry() {
         className="fixed top-0 right-0 bottom-0 w-[3px] z-40 pointer-events-none hidden md:block bg-white/5"
       >
         <motion.div
-          className="w-full bg-neon-cyan origin-top shadow-[0_0_10px_var(--neon-cyan)]"
+          className="w-full bg-neon-green origin-top shadow-[0_0_10px_var(--neon-green)]"
           style={{ scaleY: smoothProgress, height: "100%" }}
         />
       </aside>
@@ -105,12 +105,12 @@ export function ScrollTelemetry() {
       {/* Desktop Telemetry HUD Badge */}
       <div
         aria-hidden="true"
-        className="fixed bottom-4 right-4 z-40 pointer-events-none hidden md:flex items-center gap-3 px-3 py-1.5 rounded-sm border border-white/10 bg-surface-dark/85 backdrop-blur-md text-[10px] font-mono tracking-widest text-text-muted shadow-lg opacity-70 hover:opacity-100 transition-opacity"
+        className="fixed bottom-4 right-4 z-40 pointer-events-none hidden md:flex items-center gap-3 px-3 py-1.5 rounded-sm border border-white/10 bg-surface-dark/85 backdrop-blur-md text-xs font-mono tracking-widest text-text-muted shadow-lg opacity-70 hover:opacity-100 transition-opacity"
       >
         <div className="flex items-center gap-1.5">
-          <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse shadow-[0_0_6px_var(--neon-cyan)]" />
+          <span className="w-1.5 h-1.5 rounded-full bg-neon-green shadow-[0_0_6px_var(--neon-green)]" />
           <span className="text-white/40 uppercase">SYS_POS</span>
-          <span ref={pxRef} className="text-neon-cyan font-bold">
+          <span ref={pxRef} className="text-neon-green font-bold">
             0000PX
           </span>
         </div>
@@ -126,7 +126,7 @@ export function ScrollTelemetry() {
 
         <span className="text-white/20">|</span>
 
-        <span ref={statusRef} className="text-[9px] text-neon-cyan/70 tracking-wider">
+        <span ref={statusRef} className="text-xs text-neon-green/70 tracking-wider">
           ORIGIN
         </span>
       </div>

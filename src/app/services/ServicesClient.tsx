@@ -261,10 +261,10 @@ export default function ServicesClient() {
       {/* ── HERO ── */}
       <div className="border-b border-white/10 pb-6">
         <div className="flex items-center gap-2 mb-2">
-          <span className="font-mono text-[10px] text-text-muted uppercase tracking-widest">SERVICES_OS</span>
-          <span className="text-white/20 font-mono text-[10px]">|</span>
-          <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+          <span className="font-mono text-xs text-text-muted uppercase tracking-wider">SERVICES_OS</span>
+          <span className="text-white/20 font-mono text-xs">|</span>
+          <span className="font-mono text-xs text-neon-green uppercase tracking-wider flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
             SYSTEM: Online
           </span>
         </div>
@@ -307,7 +307,7 @@ export default function ServicesClient() {
           <p className="text-xs md:text-sm text-text-muted leading-relaxed max-w-2xl font-sans">
             Every project moves through the same four phases — Discovery & Scope, Design & Prototype, Build & Integrate, Launch & Handoff.
           </p>
-          <Link href="/process" className="text-xs font-mono text-neon-cyan hover:underline flex-shrink-0">
+          <Link href="/process" className="text-xs font-mono text-neon-green hover:underline flex-shrink-0">
             See the full process &rarr;
           </Link>
         </div>
@@ -336,18 +336,18 @@ export default function ServicesClient() {
               className={cn(
                 "relative overflow-hidden rounded-sm border bg-surface-card p-6 flex flex-col justify-between gap-6 transition-all duration-300",
                 tier.highlight
-                  ? "border-neon-cyan shadow-[0_0_20px_rgba(0,255,255,0.05)]"
+                  ? "border-neon-green shadow-[0_0_20px_rgba(0,255,255,0.05)]"
                   : "border-white/10 hover:border-white/20"
               )}
             >
               {tier.highlight && (
-                <div className="absolute top-0 right-0 bg-neon-cyan text-surface-dark font-mono text-[9px] px-2 py-0.5 tracking-wider font-semibold rounded-bl-sm">
+                <div className="absolute top-0 right-0 bg-neon-green text-surface-dark font-mono text-xs px-2 py-0.5 tracking-wider font-semibold rounded-bl-sm">
                   POPULAR
                 </div>
               )}
               <div className="space-y-4">
                 <div className="space-y-1">
-                  <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-wider block">
+                  <span className="font-mono text-xs text-neon-green uppercase tracking-wider block">
                     {tier.name}
                   </span>
                   <div className="text-3xl font-bold text-white tracking-tight">{tier.price}</div>
@@ -359,13 +359,13 @@ export default function ServicesClient() {
                 <ul className="space-y-2 pt-2 border-t border-white/5">
                   {tier.features.map((f, fIdx) => (
                     <li key={fIdx} className="text-xs font-mono text-white/70 flex items-start gap-2">
-                      <Check size={14} className="text-neon-cyan mt-0.5 flex-shrink-0" />
+                      <Check size={14} className="text-neon-green mt-0.5 flex-shrink-0" />
                       <span>{f}</span>
                     </li>
                   ))}
                 </ul>
                 {tier.note && (
-                  <p className="text-[10px] font-mono text-text-muted/60 italic mt-3 pt-2 border-t border-white/5">
+                  <p className="text-xs font-mono text-text-muted/60 italic mt-3 pt-2 border-t border-white/5">
                     * {tier.note}
                   </p>
                 )}
@@ -407,18 +407,18 @@ export default function ServicesClient() {
               className={cn(
                 "relative overflow-hidden rounded-sm border bg-surface-card p-6 flex flex-col justify-between gap-6 transition-all duration-300",
                 tier.highlight
-                  ? "border-neon-cyan shadow-[0_0_20px_rgba(0,255,255,0.05)]"
+                  ? "border-neon-green shadow-[0_0_20px_rgba(0,255,255,0.05)]"
                   : "border-white/10 hover:border-white/20"
               )}
             >
               {tier.highlight && (
-                <div className="absolute top-0 right-0 bg-neon-cyan text-surface-dark font-mono text-[9px] px-2 py-0.5 tracking-wider font-semibold rounded-bl-sm">
+                <div className="absolute top-0 right-0 bg-neon-green text-surface-dark font-mono text-xs px-2 py-0.5 tracking-wider font-semibold rounded-bl-sm">
                   POPULAR
                 </div>
               )}
               <div className="space-y-4">
                 <div className="space-y-1">
-                  <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-wider block">
+                  <span className="font-mono text-xs text-neon-green uppercase tracking-wider block">
                     {tier.name}
                   </span>
                   <div className="text-3xl font-bold text-white tracking-tight">{tier.price}</div>
@@ -437,7 +437,7 @@ export default function ServicesClient() {
                       )}
                     >
                       {f.included ? (
-                        <Check size={14} className="text-neon-cyan mt-0.5 flex-shrink-0" />
+                        <Check size={14} className="text-neon-green mt-0.5 flex-shrink-0" />
                       ) : (
                         <X size={14} className="text-neon-red mt-0.5 flex-shrink-0 opacity-40" />
                       )}
@@ -471,7 +471,7 @@ export default function ServicesClient() {
           <table className="w-full text-left border-collapse font-mono text-xs">
             <thead>
               <tr className="border-b border-white/10 bg-white/5">
-                <th className="p-4 font-bold text-neon-cyan uppercase tracking-wider">What&apos;s included</th>
+                <th className="p-4 font-bold text-neon-green uppercase tracking-wider">What&apos;s included</th>
                 <th className="p-4 font-bold text-white text-center w-28">Basic</th>
                 <th className="p-4 font-bold text-white text-center w-28">Growth</th>
                 <th className="p-4 font-bold text-white text-center w-28">Partner</th>
@@ -483,7 +483,7 @@ export default function ServicesClient() {
                   <td className="p-4 text-white/80">{row.name}</td>
                   <td className="p-4 text-center">
                     {row.basic ? (
-                      <Check size={16} className="text-neon-cyan mx-auto" />
+                      <Check size={16} className="text-neon-green mx-auto" />
                     ) : (
                       <span className="flex items-center justify-center">
                         <X size={16} className="text-neon-red/50 mx-auto" aria-hidden="true" />
@@ -493,7 +493,7 @@ export default function ServicesClient() {
                   </td>
                   <td className="p-4 text-center">
                     {row.growth ? (
-                      <Check size={16} className="text-neon-cyan mx-auto" />
+                      <Check size={16} className="text-neon-green mx-auto" />
                     ) : (
                       <span className="flex items-center justify-center">
                         <X size={16} className="text-neon-red/50 mx-auto" aria-hidden="true" />
@@ -503,7 +503,7 @@ export default function ServicesClient() {
                   </td>
                   <td className="p-4 text-center">
                     {row.partner ? (
-                      <Check size={16} className="text-neon-cyan mx-auto" />
+                      <Check size={16} className="text-neon-green mx-auto" />
                     ) : (
                       <span className="flex items-center justify-center">
                         <X size={16} className="text-neon-red/50 mx-auto" aria-hidden="true" />
@@ -530,13 +530,13 @@ export default function ServicesClient() {
             });
             return (
               <div key={planName} className="border border-white/10 bg-surface-card p-4 rounded-sm space-y-3">
-                <h4 className="font-mono text-xs text-neon-cyan font-bold uppercase tracking-wider">
+                <h4 className="font-mono text-xs text-neon-green font-bold uppercase tracking-wider">
                   {planName} Plan Features
                 </h4>
                 <ul className="space-y-2 border-t border-white/5 pt-2">
                   {incrementalRows.map((row, idx) => (
-                    <li key={idx} className="text-[11px] font-mono text-white/70 flex items-start gap-2">
-                      <Check size={12} className="text-neon-cyan mt-0.5 flex-shrink-0" />
+                    <li key={idx} className="text-xs font-mono text-white/70 flex items-start gap-2">
+                      <Check size={12} className="text-neon-green mt-0.5 flex-shrink-0" />
                       <span>{row.name}</span>
                     </li>
                   ))}
@@ -568,7 +568,7 @@ export default function ServicesClient() {
                 >
                   <span className="font-bold text-white tracking-wider">{item.title}</span>
                   {isOpen ? (
-                    <ChevronUp size={16} className="text-neon-cyan" />
+                    <ChevronUp size={16} className="text-neon-green" />
                   ) : (
                     <ChevronDown size={16} className="text-text-muted" />
                   )}
@@ -611,7 +611,7 @@ export default function ServicesClient() {
                 >
                   <span className="font-bold text-white tracking-wider">{item.q}</span>
                   {isOpen ? (
-                    <ChevronUp size={16} className="text-neon-cyan" />
+                    <ChevronUp size={16} className="text-neon-green" />
                   ) : (
                     <ChevronDown size={16} className="text-text-muted" />
                   )}
@@ -646,7 +646,7 @@ export default function ServicesClient() {
             <a
               href="mailto:macallan@macallanbutler.com"
               onClick={() => trackEmailClick("footer")}
-              className="text-white hover:text-neon-cyan underline transition-colors font-semibold"
+              className="text-white hover:text-neon-green underline transition-colors font-semibold"
             >
               macallan@macallanbutler.com
             </a>

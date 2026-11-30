@@ -17,12 +17,12 @@ export default function TermsPage() {
       {/* Header */}
       <div className="border-b border-white/10 pb-6">
         <div className="flex items-center gap-2 mb-2">
-          <span className="font-mono text-[10px] text-text-muted uppercase tracking-widest">
+          <span className="font-mono text-xs text-text-muted uppercase tracking-wider">
             LEGAL_OS {"//"} PROTOCOL_TERMS
           </span>
-          <span className="text-white/20 font-mono text-[10px]">|</span>
-          <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+          <span className="text-white/20 font-mono text-xs">|</span>
+          <span className="font-mono text-xs text-neon-green uppercase tracking-wider flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
             STATUS: Active
           </span>
         </div>
@@ -36,7 +36,7 @@ export default function TermsPage() {
 
       {/* Overview Card */}
       <HoloCard className="p-6 space-y-3">
-        <span className="text-[10px] font-mono text-neon-cyan tracking-widest uppercase block">
+        <span className="text-xs font-mono text-neon-green tracking-wider uppercase block">
           {"// SERVICE_AGREEMENT_FOUNDATION"}
         </span>
         <p className="text-xs md:text-sm text-text-muted font-sans leading-relaxed">
@@ -52,7 +52,7 @@ export default function TermsPage() {
         {/* Section 1 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">01.</span> Services & Scope of Work
+            <span className="text-neon-green text-xs">01.</span> Services & Scope of Work
           </h2>
           <p>
             MCB Systems provides professional web development, UI/UX architecture, performance optimization, and maintenance services across standard packages and custom contracts:
@@ -73,7 +73,7 @@ export default function TermsPage() {
         {/* Section 2 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">02.</span> Payment Terms & Billing Milestones
+            <span className="text-neon-green text-xs">02.</span> Payment Terms & Billing Milestones
           </h2>
           <p>
             Consistent with our standard Scope of Work and client onboarding agreements, payment terms are structured as follows:
@@ -94,7 +94,7 @@ export default function TermsPage() {
         {/* Section 3 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">03.</span> Intellectual Property & Codebase Ownership
+            <span className="text-neon-green text-xs">03.</span> Intellectual Property & Codebase Ownership
           </h2>
           <p>
             We believe in total client transparency and asset freedom:
@@ -112,7 +112,7 @@ export default function TermsPage() {
         {/* Section 4 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">04.</span> Portfolio & Promotional Display Rights
+            <span className="text-neon-green text-xs">04.</span> Portfolio & Promotional Display Rights
           </h2>
           <p>
             Consistent with standard industry practice and our client agreements, MCB Systems retains the perpetual, worldwide right to display completed project deliverables, screenshots, URLs, and case study descriptions within our online portfolio, project archive, and promotional marketing channels, unless an explicit Non-Disclosure Agreement (NDA) has been signed in advance.
@@ -122,7 +122,7 @@ export default function TermsPage() {
         {/* Section 5 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">05.</span> Client Cooperation & Materials
+            <span className="text-neon-green text-xs">05.</span> Client Cooperation & Materials
           </h2>
           <p>
             Timely completion of projects depends on prompt communication. The Client is responsible for supplying necessary text copy, brand imagery, vector logos, and third-party account credentials required to fulfill the Scope of Work. Delays in client feedback or asset delivery may extend project launch dates accordingly.
@@ -132,7 +132,7 @@ export default function TermsPage() {
         {/* Section 6 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">06.</span> Warranties & Limitation of Liability
+            <span className="text-neon-green text-xs">06.</span> Warranties & Limitation of Liability
           </h2>
           <p>
             All development work is executed with professional diligence, modern security standards, and thorough QA testing across major modern browsers.
@@ -145,15 +145,15 @@ export default function TermsPage() {
         {/* Section 7 */}
         <section className="space-y-3 border-t border-white/10 pt-6">
           <h2 className="text-lg font-bold font-mono tracking-tight text-white flex items-center gap-2">
-            <span className="text-neon-cyan text-xs">07.</span> Governing Law & Contact
+            <span className="text-neon-green text-xs">07.</span> Governing Law & Contact
           </h2>
           <p>
             These Terms, along with any related project agreements, shall be governed by and construed in accordance with the laws of the <strong className="text-white">State of {BRAND.governingState}</strong>, without regard to its conflict of laws principles.
           </p>
           <div className="font-mono text-xs bg-surface-card p-4 rounded border border-white/10 text-white">
-            <p className="text-neon-cyan font-bold mb-1">{BRAND.legalName}</p>
-            <p>Direct Inquiries: <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-cyan underline">{BRAND.contactEmail}</a></p>
-            <p>Web: <a href={BRAND.siteUrl} className="text-neon-cyan underline">{BRAND.siteUrl}</a></p>
+            <p className="text-neon-green font-bold mb-1">{BRAND.legalName}</p>
+            <p>Direct Inquiries: <a href={`mailto:${BRAND.contactEmail}`} className="text-neon-green underline">{BRAND.contactEmail}</a></p>
+            <p>Web: <a href={BRAND.siteUrl} className="text-neon-green underline">{BRAND.siteUrl}</a></p>
           </div>
         </section>
       </div>

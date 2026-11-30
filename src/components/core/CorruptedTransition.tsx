@@ -31,7 +31,7 @@ function GlitchLine({ text, delay }: { text: string; delay: number }) {
     }, delay);
     return () => clearTimeout(timeout);
   }, [text, delay]);
-  return <span className="font-mono text-[10px] tracking-widest text-neon-cyan/40">{display}</span>;
+  return <span className="font-mono text-xs tracking-widest text-neon-green/40">{display}</span>;
 }
 
 export function CorruptedTransition({ isPlaying, mode, onComplete }: CorruptedTransitionProps) {
@@ -188,8 +188,8 @@ export function CorruptedTransition({ isPlaying, mode, onComplete }: CorruptedTr
                 )}
               </div>
 
-              <div className="border-l-2 border-neon-cyan/50 pl-3 space-y-1">
-                <p className="font-mono text-[10px] text-text-muted tracking-widest uppercase">
+              <div className="border-l-2 border-neon-green/50 pl-3 space-y-1">
+                <p className="font-mono text-xs text-text-muted tracking-wider uppercase">
                   {isClose ? "PURGING_MODULE" : "LOADING_MODULE"}
                 </p>
                 <p className="font-mono text-sm text-white tracking-wider">
@@ -202,7 +202,7 @@ export function CorruptedTransition({ isPlaying, mode, onComplete }: CorruptedTr
                 <div className="w-full h-[3px] bg-white/10 relative overflow-visible">
                   <div
                     ref={barFillRef}
-                    className="absolute inset-y-0 left-0 w-full bg-neon-cyan origin-left"
+                    className="absolute inset-y-0 left-0 w-full bg-neon-green origin-left"
                     style={{ transform: isClose ? "scaleX(1)" : "scaleX(0)" }}
                   />
                   <div
@@ -211,24 +211,24 @@ export function CorruptedTransition({ isPlaying, mode, onComplete }: CorruptedTr
                     style={{ left: "62%", opacity: 0, transform: "translateX(8px)", mixBlendMode: "screen" }}
                   />
                 </div>
-                <div className="absolute top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-neon-cyan blur-[3px]" style={{ left: "68%" }} />
+                <div className="absolute top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-neon-green blur-[3px]" style={{ left: "68%" }} />
               </div>
 
               {/* Status */}
               <div className="flex items-center justify-between">
                 <div ref={statusTextRef} className="flex items-center gap-2" style={{ opacity: isClose ? 0 : 1 }}>
                   <motion.div
-                    className="w-1 h-1 rounded-full bg-neon-cyan"
+                    className="w-1 h-1 rounded-full bg-neon-green"
                     animate={{ opacity: [1, 0.2, 1] }}
                     transition={{ duration: 0.6, repeat: Infinity }}
                   />
-                  <span className="font-mono text-[10px] text-neon-cyan/70 tracking-widest uppercase">
+                  <span className="font-mono text-xs text-neon-green/70 tracking-wider uppercase">
                     {isClose ? "TERMINATING..." : "ACCESSING..."}
                   </span>
                 </div>
                 <div
                   ref={completeTextRef}
-                  className="font-mono text-[10px] text-neon-cyan tracking-widest uppercase"
+                  className="font-mono text-xs text-neon-green tracking-wider uppercase"
                   style={{ opacity: 0 }}
                 >
                   {isClose ? "CONNECTION_TERMINATED" : "ACCESS_GRANTED"}

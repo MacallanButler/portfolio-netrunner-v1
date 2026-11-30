@@ -12,7 +12,7 @@ interface StatBarProps {
     showValue?: boolean;
 }
 
-export function StatBar({ label, value, color = "bg-neon-cyan", className, showValue = true }: StatBarProps) {
+export function StatBar({ label, value, color = "bg-neon-green", className, showValue = true }: StatBarProps) {
     return (
         <div className={cn("w-full py-2", className)}>
             <div className="flex justify-between text-xs uppercase tracking-wider text-text-muted mb-1">

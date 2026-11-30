@@ -129,7 +129,7 @@ export default function ProcessClient() {
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                         <div className="flex items-center gap-3">
                           <span
-                            className="font-mono text-[10px] tracking-[0.3em] font-bold"
+                            className="font-mono text-xs tracking-wider font-bold"
                             style={{ color: step.color }}
                           >
                             PROTOCOL_{step.id}
@@ -161,12 +161,12 @@ export default function ProcessClient() {
                             {step.description}
                           </p>
                           <div>
-                            <p className="text-[9px] font-mono text-text-muted uppercase tracking-wider mb-2">
+                            <p className="text-xs font-mono text-text-muted uppercase tracking-wider mb-2">
                               Deliverables
                             </p>
                             <ul className="space-y-1">
                               {step.deliverables.map(d => (
-                                <li key={d} className="text-[10px] font-mono text-white/70 flex items-center gap-2">
+                                <li key={d} className="text-xs font-mono text-white/70 flex items-center gap-2">
                                   <span style={{ color: step.color }}>›</span>
                                   {d}
                                 </li>

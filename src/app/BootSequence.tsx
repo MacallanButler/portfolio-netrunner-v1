@@ -43,14 +43,14 @@ export default function BootSequence() {
       <h1 className="sr-only">MCB Systems | Full-Stack Development & UI Architecture Studio</h1>
 
       {/* Boot Logs Console (Non-blocking status readout) */}
-      <div className="font-mono text-xs md:text-sm text-text-muted self-start mb-8 space-y-1 h-28 overflow-hidden border-l-2 border-neon-cyan/30 pl-3 w-full">
+      <div className="font-mono text-xs md:text-sm text-text-muted self-start mb-8 space-y-1 h-28 overflow-hidden border-l-2 border-neon-green/30 pl-3 w-full">
         {logs.length === 0 ? (
-          <div className="text-neon-cyan/60 animate-pulse">&gt; INITIALIZING_SYSTEM...</div>
+          <div className="text-neon-green/60 animate-pulse">&gt; INITIALIZING_SYSTEM...</div>
         ) : (
           logs.map((log, i) => (
             <div
               key={i}
-              className={i === logs.length - 1 ? "text-neon-cyan transition-colors" : "text-text-muted"}
+              className={i === logs.length - 1 ? "text-neon-green transition-colors" : "text-text-muted"}
             >
               &gt; {log}
             </div>
@@ -72,8 +72,8 @@ export default function BootSequence() {
               Founded by Macallan Butler
             </p>
           </div>
-          <div className="flex items-center justify-center gap-2 text-xs md:text-sm font-mono text-neon-cyan animate-pulse">
-            <span className="w-2 h-2 rounded-full bg-neon-cyan" />
+          <div className="flex items-center justify-center gap-2 text-xs md:text-sm font-mono text-neon-green">
+            <span className="w-2 h-2 rounded-full bg-neon-green" />
             <span>Open for new client work</span>
           </div>
         </div>

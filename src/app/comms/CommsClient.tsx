@@ -76,7 +76,7 @@ export default function CommsClient() {
         <div className="flex flex-col justify-center w-full max-w-5xl mx-auto overflow-hidden">
             {/* Unified Page Header */}
             <div className="border-b border-white/10 pb-2 md:pb-3 mb-3 md:mb-4">
-                <span className="text-[10px] font-mono text-neon-cyan tracking-widest uppercase mb-0.5 block font-normal">
+                <span className="text-xs font-mono text-neon-green tracking-wider uppercase mb-0.5 block font-normal">
                     {"// SECURE_CHANNEL"}
                 </span>
                 <h1 className="text-2xl md:text-3xl font-bold tracking-tighter text-white">
@@ -93,14 +93,14 @@ export default function CommsClient() {
                     </p>
 
                     {/* Node status details */}
-                    <div className="space-y-1 pt-2 border-t border-white/5 font-mono text-[10px] text-text-muted">
+                    <div className="space-y-1 pt-2 border-t border-white/5 font-mono text-xs text-text-muted">
                         <div className="flex justify-between">
                            <span>COMMS_PORT:</span>
                            <span className="text-white">PORT_443 (TLS)</span>
                         </div>
                         <div className="flex justify-between">
                            <span>ENCRYPTION:</span>
-                           <span className="text-neon-cyan font-semibold">RSA_4096_GCM</span>
+                           <span className="text-neon-green font-semibold">RSA_4096_GCM</span>
                         </div>
                         <div className="flex justify-between">
                            <span>SYS_ROUTING:</span>
@@ -110,11 +110,11 @@ export default function CommsClient() {
 
                     {/* Transmission Logs */}
                     {logs.length > 0 && (
-                        <div className="bg-surface-dark/50 border border-white/5 p-2 rounded-sm font-mono text-[9px] space-y-1 max-h-[75px] overflow-y-auto scrollbar-none">
+                        <div className="bg-surface-dark/50 border border-white/5 p-2 rounded-sm font-mono text-xs space-y-1 max-h-[75px] overflow-y-auto scrollbar-none">
                             {logs.map((log, i) => (
                                 <div key={i} className={cn(
                                     "text-text-muted",
-                                    log.includes("DELIVERED") ? "text-neon-cyan" : log.includes("ERROR") ? "text-neon-red" : ""
+                                    log.includes("DELIVERED") ? "text-neon-green" : log.includes("ERROR") ? "text-neon-red" : ""
                                 )}>
                                     &gt; {log}
                                 </div>
@@ -128,13 +128,13 @@ export default function CommsClient() {
                     <HoloCard title="TRANSMIT_MESSAGE_PAYLOAD" className="p-3.5 sm:p-5">
                         <form onSubmit={handleSubmit} className="space-y-2.5 md:space-y-3">
                             <div className="p-2.5 bg-surface-dark/70 border border-white/10 rounded-sm">
-                                <p className="text-[11px] font-mono text-white/90 leading-relaxed">
-                                    You&apos;re reaching out to <span className="text-neon-cyan font-semibold">MCB Systems LLC</span>. Every inquiry gets a response within 1 business day.
+                                <p className="text-xs font-mono text-white/90 leading-relaxed">
+                                    You&apos;re reaching out to <span className="text-neon-green font-semibold">MCB Systems LLC</span>. Every inquiry gets a response within 1 business day.
                                 </p>
                             </div>
                             
                             <div className="space-y-1">
-                                <label className="text-[10px] font-mono text-neon-cyan uppercase tracking-wider">
+                                <label className="text-xs font-mono text-neon-green uppercase tracking-wider">
                                     Operator Name
                                 </label>
                                 <input
@@ -142,13 +142,13 @@ export default function CommsClient() {
                                     required
                                     value={formData.name}
                                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-cyan focus:outline-none focus:bg-neon-cyan/5 transition-colors text-white placeholder-white/35"
+                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-green focus:outline-none focus:bg-neon-green/5 transition-colors text-white placeholder-white/35"
                                     placeholder="Provide identification tag..."
                                 />
                             </div>
 
                             <div className="space-y-1">
-                                <label className="text-[10px] font-mono text-neon-cyan uppercase tracking-wider">
+                                <label className="text-xs font-mono text-neon-green uppercase tracking-wider">
                                     Routing Email
                                 </label>
                                 <input
@@ -156,13 +156,13 @@ export default function CommsClient() {
                                     required
                                     value={formData.email}
                                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-cyan focus:outline-none focus:bg-neon-cyan/5 transition-colors text-white placeholder-white/35"
+                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-green focus:outline-none focus:bg-neon-green/5 transition-colors text-white placeholder-white/35"
                                     placeholder="Enter communication address..."
                                 />
                             </div>
 
                             <div className="space-y-1">
-                                <label className="text-[10px] font-mono text-neon-cyan uppercase tracking-wider">
+                                <label className="text-xs font-mono text-neon-green uppercase tracking-wider">
                                     Message Body
                                 </label>
                                 <textarea
@@ -170,15 +170,15 @@ export default function CommsClient() {
                                     required
                                     value={formData.message}
                                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-cyan focus:outline-none focus:bg-neon-cyan/5 transition-colors text-white placeholder-white/35 resize-none scrollbar-none"
+                                    className="w-full bg-surface-dark border border-white/10 p-2 font-mono text-xs focus:border-neon-green focus:outline-none focus:bg-neon-green/5 transition-colors text-white placeholder-white/35 resize-none scrollbar-none"
                                     placeholder="Enter transmission details..."
                                 />
                             </div>
 
                             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-1">
-                                <p className="text-[10px] font-mono text-text-muted/75">
+                                <p className="text-xs font-mono text-text-muted/75">
                                     By transmitting, you acknowledge our{" "}
-                                    <Link href="/privacy" className="text-neon-cyan hover:underline">
+                                    <Link href="/privacy" className="text-neon-green hover:underline">
                                         Privacy Policy
                                     </Link>
                                     .

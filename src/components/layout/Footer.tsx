@@ -13,7 +13,7 @@ export function Footer({ isContact }: { isContact?: boolean }) {
       "w-full border-t border-white/10 bg-surface-dark/40 px-6 md:px-12 lg:px-16 relative z-10",
       isContact ? "py-2.5 md:py-3" : "py-6"
     )}>
-      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-text-muted">
+      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-text-muted">
         <div>
           &copy; 2026 {BRAND.legalName} &middot; by {BRAND.founder}. All rights reserved.
         </div>
@@ -23,7 +23,7 @@ export function Footer({ isContact }: { isContact?: boolean }) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackExternalLinkClick(BRAND.socials.github)}
-            className="hover:text-neon-cyan transition-colors"
+            className="hover:text-neon-green transition-colors"
           >
             [ GITHUB ]
           </a>
@@ -32,21 +32,21 @@ export function Footer({ isContact }: { isContact?: boolean }) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackExternalLinkClick(BRAND.socials.linkedin)}
-            className="hover:text-neon-cyan transition-colors"
+            className="hover:text-neon-green transition-colors"
           >
             [ LINKEDIN ]
           </a>
           <span className="text-white/20">|</span>
           <Link
             href="/privacy"
-            className="hover:text-neon-cyan transition-colors"
+            className="hover:text-neon-green transition-colors"
           >
             Privacy Policy
           </Link>
           <span className="text-white/20">|</span>
           <Link
             href="/terms"
-            className="hover:text-neon-cyan transition-colors"
+            className="hover:text-neon-green transition-colors"
           >
             Terms of Service
           </Link>

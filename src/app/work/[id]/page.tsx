@@ -13,7 +13,7 @@ import {
   Code2,
   Cpu,
   Layers,
-  Sparkles,
+  Terminal,
   Zap,
   CheckCircle2,
 } from "lucide-react";
@@ -95,21 +95,21 @@ export default async function CaseStudyPage({ params }: Props) {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-white/10 pb-4">
           <Link
             href="/gigs"
-            className="inline-flex items-center gap-2 font-mono text-xs text-text-muted hover:text-neon-cyan transition-colors"
+            className="inline-flex items-center gap-2 font-mono text-xs text-text-muted hover:text-neon-green transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>RETURN_TO_ARCHIVE</span>
           </Link>
-          <div className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+          <div className="font-mono text-xs text-neon-green uppercase tracking-wider flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
             <span>CASE_STUDY_DOSSIER // {cs.id.toUpperCase()}</span>
           </div>
         </div>
 
         {/* Header Hero Section */}
         <header className="space-y-4">
-          <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] tracking-wider uppercase">
-            <span className="px-2 py-0.5 rounded border border-neon-cyan/40 bg-neon-cyan/10 text-neon-cyan">
+          <div className="flex flex-wrap items-center gap-2 font-mono text-xs tracking-wider uppercase">
+            <span className="px-2 py-0.5 rounded border border-neon-green/40 bg-neon-green/10 text-neon-green">
               {cs.sector}
             </span>
             <span className="text-white/20">/</span>
@@ -148,12 +148,12 @@ export default async function CaseStudyPage({ params }: Props) {
         </header>
 
         {/* Visual Hero Showcase */}
-        <div className="relative overflow-hidden rounded-sm border border-neon-cyan/30 bg-surface-card shadow-2xl">
+        <div className="relative overflow-hidden rounded-sm border border-neon-green/30 bg-surface-card shadow-2xl">
           {/* Corner accents */}
-          <div className="absolute top-0 left-0 h-4 w-4 border-t-2 border-l-2 border-neon-cyan z-20" />
-          <div className="absolute top-0 right-0 h-4 w-4 border-t-2 border-r-2 border-neon-cyan z-20" />
-          <div className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-neon-cyan z-20" />
-          <div className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-neon-cyan z-20" />
+          <div className="absolute top-0 left-0 h-4 w-4 border-t-2 border-l-2 border-neon-green z-20" />
+          <div className="absolute top-0 right-0 h-4 w-4 border-t-2 border-r-2 border-neon-green z-20" />
+          <div className="absolute bottom-0 left-0 h-4 w-4 border-b-2 border-l-2 border-neon-green z-20" />
+          <div className="absolute bottom-0 right-0 h-4 w-4 border-b-2 border-r-2 border-neon-green z-20" />
 
           <div className="relative aspect-video w-full bg-surface-dark overflow-hidden">
             <NextImage
@@ -173,7 +173,7 @@ export default async function CaseStudyPage({ params }: Props) {
                   href={cs.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-4 py-2 bg-neon-cyan/10 border border-neon-cyan text-neon-cyan font-mono text-xs tracking-wider uppercase hover:bg-neon-cyan/20 transition-all shadow-[0_0_15px_rgba(0,255,255,0.15)] flex-1 sm:flex-none text-center"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2 bg-neon-green/10 border border-neon-green text-neon-green font-mono text-xs tracking-wider uppercase hover:bg-neon-green/20 transition-all shadow-[0_0_15px_rgba(0,255,255,0.15)] flex-1 sm:flex-none text-center"
                 >
                   <span>LAUNCH LIVE APPLICATION</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -208,12 +208,12 @@ export default async function CaseStudyPage({ params }: Props) {
               className="p-5 rounded-sm border border-white/10 bg-surface-card space-y-1 relative overflow-hidden"
             >
               <div className="absolute top-0 right-0 p-3 opacity-10">
-                <Zap className="w-8 h-8 text-neon-cyan" />
+                <Zap className="w-8 h-8 text-neon-green" />
               </div>
-              <p className="font-mono text-[10px] text-text-muted uppercase tracking-widest">
+              <p className="font-mono text-xs text-text-muted uppercase tracking-wider">
                 {metric.label}
               </p>
-              <p className="text-3xl font-bold font-mono text-neon-cyan">
+              <p className="text-3xl font-bold font-mono text-neon-green">
                 {metric.value}
               </p>
               <p className="text-xs text-white/50 font-sans">
@@ -226,7 +226,7 @@ export default async function CaseStudyPage({ params }: Props) {
         {/* Executive Overview & The Problem */}
         <section className="grid md:grid-cols-2 gap-6 items-start">
           <div className="p-6 rounded-sm border border-white/10 bg-surface-card space-y-3">
-            <div className="flex items-center gap-2 text-neon-cyan font-mono text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-neon-green font-mono text-xs uppercase tracking-wider">
               <Layers className="w-4 h-4" />
               <span>PROJECT_OVERVIEW</span>
             </div>
@@ -251,7 +251,7 @@ export default async function CaseStudyPage({ params }: Props) {
         {/* Architecture & Engineering Decisions */}
         <section className="p-6 md:p-8 rounded-sm border border-white/10 bg-surface-card space-y-6">
           <div className="border-b border-white/10 pb-4">
-            <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest block mb-1">
+            <span className="font-mono text-xs text-neon-green uppercase tracking-wider block mb-1">
               {"// SYSTEM_BLUEPRINT"}
             </span>
             <h2 className="text-2xl font-bold text-white">Architectural Rationale</h2>
@@ -259,19 +259,19 @@ export default async function CaseStudyPage({ params }: Props) {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
             <div className="p-3 bg-surface-dark border border-white/5 rounded">
-              <span className="text-white/40 block text-[10px] uppercase">Framework</span>
+              <span className="text-white/40 block text-xs uppercase">Framework</span>
               <span className="text-white font-medium">{cs.architecture.framework}</span>
             </div>
             <div className="p-3 bg-surface-dark border border-white/5 rounded">
-              <span className="text-white/40 block text-[10px] uppercase">Database / State</span>
+              <span className="text-white/40 block text-xs uppercase">Database / State</span>
               <span className="text-white font-medium">{cs.architecture.database}</span>
             </div>
             <div className="p-3 bg-surface-dark border border-white/5 rounded">
-              <span className="text-white/40 block text-[10px] uppercase">UI Styling Engine</span>
+              <span className="text-white/40 block text-xs uppercase">UI Styling Engine</span>
               <span className="text-white font-medium">{cs.architecture.styling}</span>
             </div>
             <div className="p-3 bg-surface-dark border border-white/5 rounded">
-              <span className="text-white/40 block text-[10px] uppercase">Infrastructure</span>
+              <span className="text-white/40 block text-xs uppercase">Infrastructure</span>
               <span className="text-white font-medium">{cs.architecture.deployment}</span>
             </div>
           </div>
@@ -285,7 +285,7 @@ export default async function CaseStudyPage({ params }: Props) {
         {/* Key Features & Technical Innovations */}
         <section className="space-y-4">
           <div className="border-b border-white/10 pb-3">
-            <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest block mb-1">
+            <span className="font-mono text-xs text-neon-green uppercase tracking-wider block mb-1">
               {"// MODULE_HIGHLIGHTS"}
             </span>
             <h2 className="text-2xl font-bold text-white">Key Engineering Innovations</h2>
@@ -298,8 +298,8 @@ export default async function CaseStudyPage({ params }: Props) {
                 className="p-5 rounded-sm border border-white/10 bg-surface-card space-y-2 flex flex-col justify-between"
               >
                 <div className="space-y-2">
-                  <div className="flex items-center gap-2 text-neon-cyan font-mono text-xs">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-neon-cyan" />
+                  <div className="flex items-center gap-2 text-neon-green font-mono text-xs">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-neon-green" />
                     <span>MOD_0{i + 1}</span>
                   </div>
                   <h3 className="text-base font-bold text-white">{feat.title}</h3>
@@ -313,8 +313,8 @@ export default async function CaseStudyPage({ params }: Props) {
         </section>
 
         {/* Bottom Contact CTA */}
-        <section className="p-8 md:p-12 rounded-sm border border-neon-cyan/30 bg-surface-card text-center space-y-4 shadow-[0_0_40px_rgba(0,255,255,0.05)]">
-          <Sparkles className="w-8 h-8 text-neon-cyan mx-auto animate-pulse" />
+        <section className="p-8 md:p-12 rounded-sm border border-neon-green/30 bg-surface-card text-center space-y-4 shadow-[0_0_40px_rgba(0,255,255,0.05)]">
+          <Terminal className="w-8 h-8 text-neon-green mx-auto" />
           <h2 className="text-2xl md:text-3xl font-bold text-white">
             Need a custom digital system like {cs.title}?
           </h2>

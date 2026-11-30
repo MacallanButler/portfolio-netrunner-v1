@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
-  --color-neon-cyan: var(--neon-cyan);
+  --color-neon-green: var(--neon-green);
+  /* Legacy alias retained for standalone /sitegrade compatibility */
+  --color-neon-cyan: var(--neon-green);
   --color-neon-red: var(--neon-red);
   --color-surface-dark: var(--surface-dark);
   --color-surface-card: var(--surface-card);
@@ -28,7 +30,8 @@
 }
 
 :root {
-  --neon-cyan: #00FF00;
+  --neon-green: #00FF00;
+  --neon-cyan: var(--neon-green);
   --neon-red: #FF003C;
   --surface-dark: #0D0D0D;
   --surface-card: #111111;
@@ -56,11 +59,11 @@ body {
 
 ::-webkit-scrollbar-thumb {
   background: var(--surface-overlay);
-  border: 1px solid var(--neon-cyan);
+  border: 1px solid var(--neon-green);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--neon-cyan);
+  background: var(--neon-green);
 }
 
 /* Utilities */
@@ -84,9 +87,24 @@ body {
 }
 
 @utility text-glow {
-  text-shadow: 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan);
+  text-shadow: 0 0 10px var(--neon-green), 0 0 20px var(--neon-green);
 }
 
 @utility box-glow {
-  box-shadow: 0 0 10px var(--neon-cyan), inset 0 0 20px rgba(0, 255, 0, 0.1);
+  box-shadow: 0 0 10px var(--neon-green), inset 0 0 20px rgba(0, 255, 0, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

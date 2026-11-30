@@ -86,12 +86,12 @@ export function TerminalPrompt({
                 response = (
                     <div className="space-y-1 text-xs text-text-muted">
                         <p>Available commands:</p>
-                        <p>  <span className="text-neon-cyan">about</span>      - Studio details and status</p>
-                        <p>  <span className="text-neon-cyan">projects</span>   - List of completed operations</p>
-                        <p>  <span className="text-neon-cyan">contact</span>    - Communications and node links</p>
-                        <p>  <span className="text-neon-cyan">clear</span>      - Clear system logs</p>
-                        <p>  <span className="text-neon-cyan">github</span>     - Link to remote code repositories</p>
-                        <p>  <span className="text-neon-cyan">linkedin</span>   - Connect on neural network</p>
+                        <p>  <span className="text-neon-green">about</span>      - Studio details and status</p>
+                        <p>  <span className="text-neon-green">projects</span>   - List of completed operations</p>
+                        <p>  <span className="text-neon-green">contact</span>    - Communications and node links</p>
+                        <p>  <span className="text-neon-green">clear</span>      - Clear system logs</p>
+                        <p>  <span className="text-neon-green">github</span>     - Link to remote code repositories</p>
+                        <p>  <span className="text-neon-green">linkedin</span>   - Connect on neural network</p>
                     </div>
                 );
                 break;
@@ -99,12 +99,12 @@ export function TerminalPrompt({
             case "whoami":
                 response = (
                     <div className="space-y-1 text-xs text-text-muted">
-                        <p><span className="text-neon-cyan">entity:</span> MCB Systems LLC</p>
-                        <p><span className="text-neon-cyan">founder:</span> Macallan Butler</p>
-                        <p><span className="text-neon-cyan">location:</span> Remote / Chicago Metro</p>
-                        <p><span className="text-neon-cyan">specialty:</span> High-fidelity React interfaces & motion architecture</p>
-                        <p><span className="text-neon-cyan">interfaces:</span> Next.js · TypeScript · CSS Grid/Flexbox</p>
-                        <p><span className="text-neon-cyan">status:</span> Open for client work and contract engagements</p>
+                        <p><span className="text-neon-green">entity:</span> MCB Systems LLC</p>
+                        <p><span className="text-neon-green">founder:</span> Macallan Butler</p>
+                        <p><span className="text-neon-green">location:</span> Remote / Chicago Metro</p>
+                        <p><span className="text-neon-green">specialty:</span> High-fidelity React interfaces & motion architecture</p>
+                        <p><span className="text-neon-green">interfaces:</span> Next.js · TypeScript · CSS Grid/Flexbox</p>
+                        <p><span className="text-neon-green">status:</span> Open for client work and contract engagements</p>
                     </div>
                 );
                 break;
@@ -115,10 +115,10 @@ export function TerminalPrompt({
                         <p className="text-white mb-1 font-semibold">PROJECT DATABASE:</p>
                         {projectsData.map(p => (
                             <p key={p.id}>
-                              • <span className="text-neon-cyan">{p.title}</span> - {p.category} ({p.client})
+                              • <span className="text-neon-green">{p.title}</span> - {p.category} ({p.client})
                             </p>
                         ))}
-                        <p className="text-[10px] text-text-muted/60 mt-1">To view full details, click project cards on the dashboard or archive grid.</p>
+                        <p className="text-xs text-text-muted/60 mt-1">To view full details, click project cards on the dashboard or archive grid.</p>
                     </div>
                 );
                 break;
@@ -127,9 +127,9 @@ export function TerminalPrompt({
                 response = (
                     <div className="space-y-1 text-xs text-text-muted">
                         <p>COMMUNICATION LINK SETTINGS:</p>
-                        <p>• Email: <a href="mailto:macallan@macallanbutler.com" onClick={() => trackEmailClick("terminal")} className="text-neon-cyan hover:underline">macallan@macallanbutler.com</a></p>
-                        <p>• Form: Visit the <span className="text-neon-cyan">Contact</span> tab in the sidebar</p>
-                        <p>• Net: Type <span className="text-neon-cyan">linkedin</span> or <span className="text-neon-cyan">github</span> to launch links</p>
+                        <p>• Email: <a href="mailto:macallan@macallanbutler.com" onClick={() => trackEmailClick("terminal")} className="text-neon-green hover:underline">macallan@macallanbutler.com</a></p>
+                        <p>• Form: Visit the <span className="text-neon-green">Contact</span> tab in the sidebar</p>
+                        <p>• Net: Type <span className="text-neon-green">linkedin</span> or <span className="text-neon-green">github</span> to launch links</p>
                     </div>
                 );
                 break;
@@ -154,7 +154,7 @@ export function TerminalPrompt({
             case "hack":
             case "sudo":
                 response = (
-                    <div className="text-xs text-neon-cyan font-mono animate-pulse">
+                    <div className="text-xs text-neon-green font-mono animate-pulse">
                         <p>ACCESSING BACKDOOR MAINFRAME...</p>
                         <p>DECRYPTING SYSTEM PORTAL... SUCCESS</p>
                         <p className="text-white mt-1">WELCOME OPERATOR. SYSTEM CORE DECRYPTED.</p>
@@ -186,7 +186,7 @@ export function TerminalPrompt({
             {history.map((item, idx) => (
                 <div key={idx} className="space-y-1.5">
                     <div className="flex items-center gap-2">
-                        <span className="text-neon-cyan">{user}@{host}</span>
+                        <span className="text-neon-green">{user}@{host}</span>
                         <span className="text-text-muted">:{path}$</span>
                         <span className="text-text-primary">{item.cmd}</span>
                     </div>
@@ -201,11 +201,11 @@ export function TerminalPrompt({
             {/* Auto Typing Render */}
             {!isAutoTypingComplete && (
                 <div className="flex items-center gap-2">
-                    <span className="text-neon-cyan">{user}@{host}</span>
+                    <span className="text-neon-green">{user}@{host}</span>
                     <span className="text-text-muted">:{path}$</span>
                     <span className="text-text-primary">
                         {typedCommand}
-                        <span className="inline-block w-2 h-4 bg-neon-cyan ml-1 animate-pulse" />
+                        <span className="inline-block w-2 h-4 bg-neon-green ml-1 animate-pulse" />
                     </span>
                 </div>
             )}
@@ -213,7 +213,7 @@ export function TerminalPrompt({
             {/* Interactive Input Form */}
             {isAutoTypingComplete && (
                 <form onSubmit={handleFormSubmit} className="flex items-center gap-2 pt-1">
-                    <span className="text-neon-cyan">{user}@{host}</span>
+                    <span className="text-neon-green">{user}@{host}</span>
                     <span className="text-text-muted">:{path}$</span>
                     <div className="flex-1 flex items-center relative">
                         <input

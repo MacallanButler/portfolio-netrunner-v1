@@ -6,16 +6,17 @@ import { Shell } from "@/components/layout/Shell";
 import { ProjectModalProvider } from "@/context/ProjectModalContext";
 import { ModalOrchestrator } from "@/components/core/ModalOrchestrator";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
+import { MotionProvider } from "@/components/providers/MotionProvider";
 import "./globals.css";
 
 const inter = Inter({
-  variable: "--font-sans",
+  variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
   display: "swap",
 });
@@ -88,18 +89,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased bg-surface-dark text-text-primary selection:bg-neon-cyan/30 selection:text-neon-cyan`}
+        className="antialiased bg-surface-dark text-text-primary font-sans selection:bg-neon-green/30 selection:text-neon-green"
       >
-        <SmoothScrollProvider>
-          <ProjectModalProvider>
-            <Shell>
-              {children}
-            </Shell>
-            <ModalOrchestrator />
-          </ProjectModalProvider>
-        </SmoothScrollProvider>
+        <MotionProvider>
+          <SmoothScrollProvider>
+            <ProjectModalProvider>
+              <Shell>
+                {children}
+              </Shell>
+              <ModalOrchestrator />
+            </ProjectModalProvider>
+          </SmoothScrollProvider>
+        </MotionProvider>
 
         <Script
           async

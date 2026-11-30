@@ -60,7 +60,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     if (isStandalone) {
         return (
             <div 
-                className="flex min-h-screen bg-surface-dark text-text-primary font-sans selection:bg-neon-cyan/30 selection:text-neon-cyan"
+                className="flex min-h-screen bg-surface-dark text-text-primary font-sans selection:bg-neon-green/30 selection:text-neon-green"
             >
                 <ScanlineOverlay />
 
@@ -86,7 +86,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         <div 
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
-            className="flex min-h-screen bg-surface-dark text-text-primary font-sans selection:bg-neon-cyan/30 selection:text-neon-cyan"
+            className="flex min-h-screen bg-surface-dark text-text-primary font-sans selection:bg-neon-green/30 selection:text-neon-green"
         >
             <ScanlineOverlay />
             <ScrollTelemetry />

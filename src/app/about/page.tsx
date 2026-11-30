@@ -65,10 +65,10 @@ export default function AboutPage() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-2.5 border-b border-white/10 pb-4">
           <div>
             <div className="flex items-center gap-2 mb-1.5">
-              <span className="font-mono text-[10px] text-text-muted uppercase tracking-widest">ABOUT_OS</span>
-              <span className="text-white/20 font-mono text-[10px]">|</span>
-              <span className="font-mono text-[10px] text-neon-cyan uppercase tracking-widest flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
+              <span className="font-mono text-xs text-text-muted uppercase tracking-wider">ABOUT_OS</span>
+              <span className="text-white/20 font-mono text-xs">|</span>
+              <span className="font-mono text-xs text-neon-green uppercase tracking-wider flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-neon-green" />
                 STATUS: Online
               </span>
             </div>
