@@ -70,8 +70,8 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       { label: "Engine Recalculation", value: "< 5ms", subtext: "Deterministic asymptotic formula evaluation" },
       { label: "Ingestion Deduplication", value: "100%", subtext: "External ID collision prevention" }
     ],
-    liveUrl: "https://slipspace.macallanbutler.com",
-    repoUrl: "https://github.com/MacallanButler/proj-slipspace"
+    liveUrl: "https://slipspaces.win",
+    repoUrl: "https://github.com/MacallanButler"
   },
   apex_drop: {
     id: "apex_drop",
@@ -275,7 +275,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       { label: "Mobile LCP", value: "0.9s", subtext: "Ultra-optimized WebP asset pipeline" },
       { label: "A/B Switch Latency", value: "Instant", subtext: "Zero-rebuild parallel routes" }
     ],
-    liveUrl: "https://cdm.macallanbutler.com",
+    liveUrl: null,
     repoUrl: "https://github.com/MacallanButler"
   },
   fox_valley_hvac: {
@@ -444,10 +444,17 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
   }
 };
 
-export function getCaseStudy(id: string): CaseStudy | undefined {
-  // Direct match or normalized key
-  if (CASE_STUDIES[id]) return CASE_STUDIES[id];
+export function getCaseStudySlug(id: string): string | undefined {
+  if (CASE_STUDIES[id]) return id;
   const normalizedKey = id.replace(/^proj_/, "");
-  if (CASE_STUDIES[normalizedKey]) return CASE_STUDIES[normalizedKey];
-  return Object.values(CASE_STUDIES).find(cs => cs.id === id || cs.id === `proj_${id}`);
+  if (CASE_STUDIES[normalizedKey]) return normalizedKey;
+  const entry = Object.entries(CASE_STUDIES).find(
+    ([, cs]) => cs.id === id || cs.id === `proj_${id}`
+  );
+  return entry?.[0];
+}
+
+export function getCaseStudy(id: string): CaseStudy | undefined {
+  const slug = getCaseStudySlug(id);
+  return slug ? CASE_STUDIES[slug] : undefined;
 }

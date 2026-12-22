@@ -6,13 +6,9 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { GlitchText } from "@/components/core/GlitchText";
 import { SystemBadge } from "@/components/core/SystemBadge";
-import { ArrowLeft, ExternalLink } from "lucide-react";
-import { trackExternalLinkClick } from "@/lib/analytics";
+import { ArrowLeft } from "lucide-react";
 
 export default function CDMClient() {
-  const handleLinkClick = (url: string) => {
-    trackExternalLinkClick(url);
-  };
 
   return (
     <div className="min-h-screen flex flex-col justify-between py-8 px-4 md:px-8 max-w-6xl mx-auto space-y-12 relative">
@@ -40,7 +36,7 @@ export default function CDMClient() {
           {"// DESIGN CONCEPT VARIANT TESTING (A/B)"}
         </p>
         <p className="text-sm text-text-muted leading-relaxed font-sans">
-          An unsolicited design exploration comparing two distinct homepage concepts. Compare the aesthetics, typography, and layout directions below, then click to launch the live prototype nodes.
+          An unsolicited design exploration comparing two distinct homepage concepts. Compare the aesthetics, typography, and layout directions below.
         </p>
       </section>
 
@@ -97,16 +93,9 @@ export default function CDMClient() {
             </div>
           </div>
 
-          <a
-            href="https://cdmv1.macallanbutler.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => handleLinkClick("https://cdmv1.macallanbutler.com")}
-            className="mt-8 flex items-center justify-center gap-2 w-full py-3 border border-neon-green text-neon-green font-mono text-xs tracking-wider uppercase transition-all duration-200 hover:bg-neon-green/10 hover:shadow-[0_0_20px_rgba(0,255,255,0.2)]"
-          >
-            <span>LAUNCH CONCEPT A</span>
-            <ExternalLink size={12} />
-          </a>
+          <div className="mt-8 flex items-center justify-center gap-2 w-full py-3 border border-white/15 bg-white/[0.03] text-text-muted font-mono text-xs tracking-wider uppercase select-none">
+            <span>CONCEPT SHOWCASE // NOT HOSTED</span>
+          </div>
         </motion.div>
 
         {/* Variant B (V2) Card */}
@@ -160,16 +149,9 @@ export default function CDMClient() {
             </div>
           </div>
 
-          <a
-            href="https://cdmv2.macallanbutler.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => handleLinkClick("https://cdmv2.macallanbutler.com")}
-            className="mt-8 flex items-center justify-center gap-2 w-full py-3 border border-neon-green text-neon-green font-mono text-xs tracking-wider uppercase transition-all duration-200 hover:bg-neon-green/10 hover:shadow-[0_0_20px_rgba(0,255,255,0.2)]"
-          >
-            <span>LAUNCH CONCEPT B</span>
-            <ExternalLink size={12} />
-          </a>
+          <div className="mt-8 flex items-center justify-center gap-2 w-full py-3 border border-white/15 bg-white/[0.03] text-text-muted font-mono text-xs tracking-wider uppercase select-none">
+            <span>CONCEPT SHOWCASE // NOT HOSTED</span>
+          </div>
         </motion.div>
       </main>
 

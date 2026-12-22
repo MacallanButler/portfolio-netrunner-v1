@@ -67,9 +67,9 @@
     "status": "CONCEPT",
     "completionDate": "2026-03-01",
     "repoUrl": "https://github.com/MacallanButler",
-    "liveUrl": "https://cdm.macallanbutler.com",
-    "liveUrlA": "https://cdmv1.macallanbutler.com",
-    "liveUrlB": "https://cdmv2.macallanbutler.com",
+    "liveUrl": null,
+    "liveUrlA": null,
+    "liveUrlB": null,
     "previewUrl": "/previews/cafe_du_monde_v1.webp",
     "previewUrlB": "/previews/cafe_du_monde_v2.webp"
   },
@@ -109,8 +109,8 @@
     ],
     "status": "COMPLETED",
     "completionDate": "2026-09-13",
-    "repoUrl": "https://github.com/MacallanButler/proj-slipspace",
-    "liveUrl": "https://slipspace.macallanbutler.com",
+    "repoUrl": "https://github.com/MacallanButler",
+    "liveUrl": "https://slipspaces.win",
     "previewUrl": "/previews/proj_slipspace.webp"
   },
   {

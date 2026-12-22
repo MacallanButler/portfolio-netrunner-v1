@@ -1,6 +1,6 @@
 # MCB Systems LLC — Full Technical & Commercial Overview
 
-> MCB Systems LLC is a web development and UI architecture studio founded and operated by Macallan Butler in Charlotte, NC. The studio designs, builds, and maintains high-speed web software, client platforms, and high-converting marketing engines for ambitious businesses and trades nationwide.
+> MCB Systems LLC is a Full-Stack Development and UI Architecture Studio founded and operated by Macallan Butler in St. Charles, IL. The studio designs, builds, and maintains high-speed web software, client platforms, and high-converting marketing engines for local businesses across the Fox Valley and ambitious clients nationwide.
 
 ---
 
@@ -8,12 +8,13 @@
 - **Legal Entity:** MCB Systems LLC
 - **Brand / Studio Name:** MCB Systems
 - **Founder & Lead Architect:** Macallan Butler
-- **Location:** Charlotte, North Carolina, USA (Serving clients nationwide)
+- **Location:** St. Charles, Illinois, USA (Serving local businesses across the Fox Valley & clients nationwide)
 - **Primary Website:** https://macallanbutler.com
 - **Inquiries & Contact:** macallan@macallanbutler.com
 - **Social Profiles:**
+  - LinkedIn (Company): https://www.linkedin.com/company/mcb-systems-studio
+  - LinkedIn (Founder): https://www.linkedin.com/in/macallanbutler
   - GitHub: https://github.com/MacallanButler
-  - LinkedIn: https://www.linkedin.com/in/macallanbutler
 - **Education & Credentials:**
   - Bachelor of Science in Graphic Information Technology (Full-Stack Web Development Emphasis), Arizona State University.
   - Specialization: User-first UI architecture, reactive state management, Core Web Vitals optimization, and robust headless backend integration.
@@ -123,7 +124,7 @@ All maintenance plans are month-to-month with no long-term contracts. Clients ca
 
 - **Slipspace (Scientific Aerospace Telemetry Observatory):**
   - URL: https://macallanbutler.com/work/slipspace
-  - Live Site: https://slipspace.macallanbutler.com
+  - Live Site: https://slipspaces.win
   - Stack: Next.js 14, React 18, TypeScript, Tailwind CSS, Supabase PostgreSQL, arXiv & NASA API ingestion.
   - Highlights: Asymptotic exponential decay scoring engine calculating time-to-interplanetary flight, edge automated arXiv feed ingestion pipeline, authenticated curator dashboard.
 

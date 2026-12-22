@@ -10,7 +10,7 @@ import { GlitchText } from "@/components/core/GlitchText";
 import { getTechColor } from "@/lib/techColors";
 import { cn } from "@/lib/utils";
 import { trackExternalLinkClick } from "@/lib/analytics";
-import { getCaseStudy } from "@/data/caseStudies";
+import { getCaseStudySlug } from "@/data/caseStudies";
 
 export function ProjectModal() {
   const { activeProject, isClosing, closeProject } = useProjectModal();
@@ -35,7 +35,8 @@ export function ProjectModal() {
   }, [handleClose, activeProject, isClosing]);
 
   const isVisible = !!activeProject || isClosing;
-  const hasCaseStudy = activeProject ? !!getCaseStudy(activeProject.id) : false;
+  const caseStudySlug = activeProject ? getCaseStudySlug(activeProject.id) : undefined;
+  const hasCaseStudy = !!caseStudySlug;
   const previewSrc = activeProject
     ? (activeVariant === "B" && activeProject.previewUrlB ? activeProject.previewUrlB : activeProject.previewUrl)
     : null;
@@ -220,7 +221,7 @@ export function ProjectModal() {
                 )}
 
                 {/* A/B VARIANT SELECTOR */}
-                {activeProject?.liveUrlB && (
+                {(activeProject?.previewUrlB || activeProject?.liveUrlB) && (
                   <div className="space-y-2 border-t border-white/5 pt-3 mt-2">
                     <p className="font-mono text-xs text-text-muted uppercase tracking-wider">{"// SELECT VARIANT"}</p>
                     <div className="flex gap-1.5 p-1 bg-surface-dark border border-white/10 rounded-sm">
@@ -257,9 +258,9 @@ export function ProjectModal() {
 
                 {/* CASE STUDY & LAUNCH ACTION BUTTONS */}
                 <div className="mt-4 lg:mt-auto space-y-2 flex-shrink-0">
-                  {hasCaseStudy ? (
+                  {hasCaseStudy && caseStudySlug ? (
                     <Link
-                      href={`/work/${activeProject?.id}`}
+                      href={`/work/${caseStudySlug}`}
                       onClick={handleClose}
                       className="flex items-center justify-center gap-2 w-full px-4 py-2.5 bg-neon-green/10 border border-neon-green/60 text-neon-green hover:bg-neon-green/20 hover:border-neon-green font-mono text-xs tracking-wider uppercase transition-all duration-150 group"
                     >
